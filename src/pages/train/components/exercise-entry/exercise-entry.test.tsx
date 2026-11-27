@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
-import type { Exercise, SessionExerciseEntry } from '../../../../types'
+import type { Exercise, Session, SessionExerciseEntry } from '../../../../types'
 import { ExerciseEntryComponent } from './exercise-entry'
 
 const exercise: Exercise = {
@@ -336,5 +336,70 @@ describe('ExerciseEntryComponent', () => {
     await userEvent.type(input, '6-10{Escape}')
     expect(onChange).not.toHaveBeenCalled()
     expect(screen.queryByRole('textbox', { name: 'Rep range target' })).not.toBeInTheDocument()
+  })
+})
+
+describe('ExerciseEntryComponent unilateral and spot sets', () => {
+  const row: Exercise = { ...exercise, id: 'ex2', name: 'One-Arm Row', unilateral: true }
+
+  it('adds a left/right pair when a set is added to a unilateral exercise', async () => {
+    const onChange = vi.fn()
+    const pair: SessionExerciseEntry = {
+      exerciseId: 'ex2',
+      sets: [
+        { reps: 8, weight: 20, unit: 'kg', side: 'left', done: true },
+        { reps: 7, weight: 20, unit: 'kg', side: 'right', done: true },
+      ],
+    }
+    render(<ExerciseEntryComponent exercise={row} entry={pair} sessions={[]} onChange={onChange} onRemove={vi.fn()} />)
+
+    await userEvent.click(screen.getByText('Add Set'))
+
+    expect(onChange).toHaveBeenCalledWith({
+      ...pair,
+      sets: [
+        ...pair.sets,
+        { reps: 8, weight: 20, unit: 'kg', side: 'left' },
+        { reps: 7, weight: 20, unit: 'kg', side: 'right' },
+      ],
+    })
+  })
+
+  it('gives both sides of a pair the same set number', () => {
+    const pairs: SessionExerciseEntry = {
+      exerciseId: 'ex2',
+      sets: [
+        { reps: 0, weight: 20, unit: 'kg', side: 'left' },
+        { reps: 0, weight: 20, unit: 'kg', side: 'right' },
+        { reps: 0, weight: 20, unit: 'kg', side: 'left' },
+        { reps: 0, weight: 20, unit: 'kg', side: 'right' },
+      ],
+    }
+    render(<ExerciseEntryComponent exercise={row} entry={pairs} sessions={[]} onChange={vi.fn()} onRemove={vi.fn()} />)
+
+    expect(screen.getAllByText('1')).toHaveLength(2)
+    expect(screen.getAllByText('2')).toHaveLength(2)
+  })
+
+  it('shows spot reps and sides from last time', () => {
+    const last: Session = {
+      id: 's1',
+      date: '2026-11-20T10:00:00.000Z',
+      label: '',
+      entries: [
+        {
+          exerciseId: 'ex2',
+          sets: [
+            { reps: 7, weight: 22, unit: 'kg', side: 'left', spotReps: 2 },
+            { reps: 8, weight: 22, unit: 'kg', side: 'right' },
+          ],
+        },
+      ],
+    }
+    render(
+      <ExerciseEntryComponent exercise={row} entry={entry} sessions={[last]} onChange={vi.fn()} onRemove={vi.fn()} />,
+    )
+
+    expect(screen.getByText('Last: L 7+2×22kg / R 8×22kg')).toBeInTheDocument()
   })
 })

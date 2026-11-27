@@ -121,6 +121,15 @@ describe('ExerciseDetail', () => {
     expect(screen.getByText('View Mode')).toBeInTheDocument()
   })
 
+  it('saves the unilateral option from the edit form', async () => {
+    const onSave = vi.fn()
+    render(<ExerciseDetail {...defaultProps} exercise={base} onSave={onSave} />)
+    await userEvent.click(screen.getByRole('button', { name: /edit/i }))
+    await userEvent.click(screen.getByRole('button', { name: 'Unilateral (L/R)' }))
+    await userEvent.click(screen.getByRole('button', { name: /^save$/i }))
+    expect(onSave).toHaveBeenCalledWith(expect.objectContaining({ unilateral: true }))
+  })
+
   it('submits with Enter and muscle-mode buttons do not submit', async () => {
     const onSave = vi.fn()
     render(<ExerciseDetail {...defaultProps} exercise={base} onSave={onSave} />)

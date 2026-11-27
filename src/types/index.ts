@@ -134,6 +134,8 @@ export interface Exercise {
   description?: string
   customImages?: string[]
   defaultWarmup?: boolean
+  /** Trained one side at a time: every set is logged as a left/right pair. */
+  unilateral?: boolean
   progressResetAt?: string
 }
 
@@ -182,12 +184,19 @@ export function migrateExercise(ex: Exercise): Exercise {
 
 export type SetType = 'normal' | 'warmup' | 'drop' | 'failure'
 
+export type SetSide = 'left' | 'right'
+
 export interface SetEntry {
+  /** Reps done without help. PR, volume and progression tips count only these. */
   reps: number
   weight: number
   unit: 'kg' | 'lbs'
   done?: boolean
   type?: SetType
+  /** Extra reps finished with a spotter's help, on top of `reps`. */
+  spotReps?: number
+  /** Which side a set of a unilateral exercise belongs to. */
+  side?: SetSide
 }
 
 export interface SessionExerciseEntry {

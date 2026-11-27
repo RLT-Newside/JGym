@@ -90,6 +90,23 @@ describe('ExerciseForm', () => {
     expect(onSave.mock.calls[0][0].defaultWarmup).toBe(true)
   })
 
+  it('saves unilateral: true when Unilateral is selected', async () => {
+    const onSave = vi.fn()
+    render(<ExerciseForm {...defaultProps} onSave={onSave} />)
+    await userEvent.type(screen.getByPlaceholderText('e.g. Bench Press'), 'One-Arm Row')
+    await userEvent.click(screen.getByRole('button', { name: 'Unilateral (L/R)' }))
+    await userEvent.click(screen.getByText('Save'))
+    expect(onSave.mock.calls[0][0].unilateral).toBe(true)
+  })
+
+  it('does not save unilateral when left at Bilateral', async () => {
+    const onSave = vi.fn()
+    render(<ExerciseForm {...defaultProps} onSave={onSave} />)
+    await userEvent.type(screen.getByPlaceholderText('e.g. Bench Press'), 'Bench Press')
+    await userEvent.click(screen.getByText('Save'))
+    expect(onSave.mock.calls[0][0].unilateral).toBeUndefined()
+  })
+
   it('pre-fills With warmup when editing an exercise with defaultWarmup: true', async () => {
     const onSave = vi.fn()
     render(

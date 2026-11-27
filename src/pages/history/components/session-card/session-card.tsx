@@ -3,8 +3,9 @@
 import { ChevronDown, ChevronUp, Clock, Trash2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import type { Exercise, Session } from '../../../../types'
-import { formatDate, formatTimer } from '../../../../utils/format'
+import { formatDate, formatSet, formatTimer } from '../../../../utils/format'
 import { calculatePR } from '../../../../utils/pr'
+import { setNumbers } from '../../../../utils/sets'
 
 interface Props {
   session: Session
@@ -90,6 +91,7 @@ export function SessionCard({ session, sessions, exercises, onDelete, onEditDura
           {session.entries.map((entry) => {
             const ex = exercises.find((e) => e.id === entry.exerciseId)
             const isNewPR = newPRExerciseIds.has(entry.exerciseId)
+            const numbers = setNumbers(entry.sets)
             return (
               <div key={entry.exerciseId}>
                 <p className="font-heading text-sm mb-1 flex items-center gap-2">
@@ -98,8 +100,7 @@ export function SessionCard({ session, sessions, exercises, onDelete, onEditDura
                 </p>
                 {entry.sets.map((set, j) => (
                   <p key={j} className="text-xs text-white/40 pl-2">
-                    Set {j + 1}: {set.reps} × {set.weight}
-                    {set.unit}
+                    Set {numbers[j]}: {formatSet(set, ' × ')}
                   </p>
                 ))}
               </div>

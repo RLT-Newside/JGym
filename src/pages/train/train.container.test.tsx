@@ -136,6 +136,61 @@ describe('TrainContainer', () => {
     expect(screen.getByText('Warm')).toBeInTheDocument()
   })
 
+  it('adds a unilateral exercise as a left/right pair', async () => {
+    const row: Exercise = { ...makeExercise('ex-row', 'One-Arm Row'), unilateral: true }
+    renderWithAppData(<TrainContainer />, { exercises: [row] })
+    await userEvent.click(screen.getByText('Start Training'))
+    await userEvent.click(screen.getByText('Add Exercise'))
+    await userEvent.click(screen.getByText('One-Arm Row'))
+    expect(screen.getAllByText('L')).toHaveLength(1)
+    expect(screen.getAllByText('R')).toHaveLength(1)
+  })
+
+  it('starts with a left/right pair for a pre-selected unilateral exercise', async () => {
+    const row: Exercise = { ...makeExercise('ex-row', 'One-Arm Row'), unilateral: true }
+    renderWithAppData(<TrainContainer />, { exercises: [row], preSelectedExercise: row })
+    await userEvent.click(screen.getByText('Start Training'))
+    expect(screen.getAllByText('L')).toHaveLength(1)
+    expect(screen.getAllByText('R')).toHaveLength(1)
+  })
+
+  it('starts a plan day with one left/right pair per planned set of a unilateral exercise', async () => {
+    const row: Exercise = { ...makeExercise('ex-row', 'One-Arm Row'), unilateral: true }
+    const savedPlans: SavedPlan[] = [
+      {
+        id: 'p1',
+        name: 'Upper/Lower',
+        currentDayIndex: 0,
+        createdAt: new Date().toISOString(),
+        days: [
+          {
+            label: 'Rows Day',
+            focus: 'Back',
+            exerciseIds: ['ex-row'],
+            defaults: [{ exerciseId: 'ex-row', sets: 3, reps: '8-12' }],
+          },
+        ],
+      },
+    ]
+    renderWithAppData(<TrainContainer />, { exercises: [row], savedPlans })
+    await userEvent.click(screen.getByText('Upper/Lower'))
+    const dayButtons = screen.getAllByRole('button', { name: /Rows Day/ })
+    await userEvent.click(dayButtons[dayButtons.length - 1])
+    expect(screen.getAllByText('L')).toHaveLength(3)
+    expect(screen.getAllByText('R')).toHaveLength(3)
+  })
+
+  it('splits the planned sets into pairs when an exercise is replaced by a unilateral one', async () => {
+    const squat = makeExercise('ex1', 'Squat')
+    const lunge: Exercise = { ...makeExercise('ex2', 'Lunge'), unilateral: true }
+    renderWithAppData(<TrainContainer />, { exercises: [squat, lunge], preSelectedExercise: squat })
+    await userEvent.click(screen.getByText('Start Training'))
+    await userEvent.click(screen.getByTitle('Replace exercise'))
+    await userEvent.click(screen.getByText('Lunge'))
+    expect(screen.getAllByText('L')).toHaveLength(1)
+    expect(screen.getAllByText('R')).toHaveLength(1)
+  })
+
   it('calls setActiveSessionRunning(true) when a session starts', async () => {
     const setActiveSessionRunning = vi.fn()
     renderWithAppData(<TrainContainer />, { setActiveSessionRunning })

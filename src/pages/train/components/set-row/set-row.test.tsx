@@ -103,3 +103,52 @@ describe('SetRow set-type display', () => {
     expect(onChange).toHaveBeenCalledWith(expect.objectContaining({ type: 'warmup' }))
   })
 })
+
+describe('SetRow spot reps', () => {
+  it('records spot reps on top of the own reps', async () => {
+    const onChange = vi.fn()
+    render(<SetRow index={0} set={{ ...baseSet, reps: 7, done: true }} onChange={onChange} onDelete={vi.fn()} />)
+
+    await userEvent.selectOptions(screen.getByLabelText('Spot reps'), '2')
+
+    expect(onChange).toHaveBeenLastCalledWith({ ...baseSet, reps: 7, done: true, spotReps: 2 })
+  })
+
+  it('removes spot reps when "no spot" is picked', async () => {
+    const onChange = vi.fn()
+    render(<SetRow index={0} set={{ ...baseSet, reps: 7, spotReps: 2 }} onChange={onChange} onDelete={vi.fn()} />)
+
+    await userEvent.selectOptions(screen.getByLabelText('Spot reps'), '0')
+
+    expect(onChange).toHaveBeenLastCalledWith({ ...baseSet, reps: 7, spotReps: undefined })
+  })
+
+  it('shows the spot reps of the set', () => {
+    render(<SetRow index={0} set={{ ...baseSet, reps: 7, spotReps: 2 }} onChange={vi.fn()} onDelete={vi.fn()} />)
+    expect(screen.getByText('+2')).toBeInTheDocument()
+  })
+
+  it('offers no spot reps on a warmup set', () => {
+    render(<SetRow index={0} set={{ ...baseSet, reps: 7, type: 'warmup' }} onChange={vi.fn()} onDelete={vi.fn()} />)
+    expect(screen.queryByLabelText('Spot reps')).not.toBeInTheDocument()
+  })
+})
+
+describe('SetRow side of a unilateral set', () => {
+  it('labels which side the set belongs to', () => {
+    const { rerender } = render(
+      <SetRow index={1} set={{ ...baseSet, side: 'left' }} onChange={vi.fn()} onDelete={vi.fn()} />,
+    )
+    expect(screen.getByText('2')).toBeInTheDocument()
+    expect(screen.getByText('L')).toBeInTheDocument()
+
+    rerender(<SetRow index={1} set={{ ...baseSet, side: 'right' }} onChange={vi.fn()} onDelete={vi.fn()} />)
+    expect(screen.getByText('R')).toBeInTheDocument()
+  })
+
+  it('shows no side on a bilateral set', () => {
+    render(<SetRow index={0} set={baseSet} onChange={vi.fn()} onDelete={vi.fn()} />)
+    expect(screen.queryByText('L')).not.toBeInTheDocument()
+    expect(screen.queryByText('R')).not.toBeInTheDocument()
+  })
+})

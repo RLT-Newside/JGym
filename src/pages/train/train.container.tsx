@@ -6,7 +6,11 @@ import { useMediaSession } from '../../hooks/useMediaSession'
 import { useActiveSession } from '../../hooks/useSession'
 import type { Exercise, SavedPlan, Session, SessionExerciseEntry, SetEntry } from '../../types'
 import { calculatePR } from '../../utils/pr'
+import { expandForSides, matchSides } from '../../utils/sets'
 import { TrainView } from './train.view'
+
+const BLANK_SET: SetEntry = { reps: 0, weight: 0, unit: 'kg' }
+const WARMUP_SET: SetEntry = { ...BLANK_SET, type: 'warmup' }
 
 export function TrainContainer() {
   const {
@@ -46,7 +50,7 @@ export function TrainContainer() {
     if (preSelectedExercise) {
       const entry: SessionExerciseEntry = {
         exerciseId: preSelectedExercise.id,
-        sets: [{ reps: 0, weight: 0, unit: 'kg' }],
+        sets: expandForSides(preSelectedExercise, BLANK_SET),
       }
       startSession(label, [entry])
       onClearPreSelected?.()
@@ -65,14 +69,8 @@ export function TrainContainer() {
         const ex = exercises.find((e) => e.id === id)!
         const def = day.defaults.find((d) => d.exerciseId === id)
         const numSets = def?.sets ?? 3
-        const workingSets: SetEntry[] = Array.from({ length: numSets }, () => ({
-          reps: 0,
-          weight: 0,
-          unit: 'kg' as const,
-        }))
-        const sets: SetEntry[] = ex.defaultWarmup
-          ? [{ reps: 0, weight: 0, unit: 'kg' as const, type: 'warmup' as const }, ...workingSets]
-          : workingSets
+        const workingSets = Array.from({ length: numSets }, () => expandForSides(ex, BLANK_SET)).flat()
+        const sets = ex.defaultWarmup ? [...expandForSides(ex, WARMUP_SET), ...workingSets] : workingSets
         return { exerciseId: id, sets, repRange: def?.reps }
       })
     startSession(`${plan.name} – ${day.label}`, entries, {
@@ -88,8 +86,8 @@ export function TrainContainer() {
     const exists = active.entries.some((e) => e.exerciseId === exercise.id)
     if (exists) return
     const sets: SetEntry[] = []
-    if (exercise.defaultWarmup) sets.push({ reps: 0, weight: 0, unit: 'kg', type: 'warmup' })
-    sets.push({ reps: 0, weight: 0, unit: 'kg' })
+    if (exercise.defaultWarmup) sets.push(...expandForSides(exercise, WARMUP_SET))
+    sets.push(...expandForSides(exercise, BLANK_SET))
     const entry: SessionExerciseEntry = { exerciseId: exercise.id, sets }
     updateEntries([...active.entries, entry])
   }
@@ -133,7 +131,8 @@ export function TrainContainer() {
   const handleReplaceExercise = (index: number, replacement: Exercise) => {
     if (!active) return
     const entries = [...active.entries]
-    entries[index] = { ...entries[index], exerciseId: replacement.id }
+    const sets = matchSides(entries[index].sets, !!replacement.unilateral)
+    entries[index] = { ...entries[index], exerciseId: replacement.id, sets }
     updateEntries(entries)
   }
 

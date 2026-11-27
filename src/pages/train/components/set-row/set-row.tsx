@@ -13,8 +13,11 @@ const SET_TYPE_CLASS: Record<SetType, string> = {
   drop: 'w-10 rounded bg-orange-400/15 text-orange-300',
   failure: 'w-10 rounded bg-red-400/15 text-red-300',
 }
+const SIDE_LABEL = { left: 'L', right: 'R' } as const
+const SPOT_OPTIONS = [0, 1, 2, 3, 4, 5]
 
 interface Props {
+  /** Zero-based position of the set among the sets on its side. */
   index: number
   set: SetEntry
   repRange?: string
@@ -81,21 +84,35 @@ export function SetRow({ index, set, repRange, onChange, onDelete }: Props) {
     onChange({ ...set, type: next })
   }
 
+  const handleSpotChange = (val: string) => {
+    const n = parseInt(val, 10)
+    onChange({ ...set, spotReps: n > 0 ? n : undefined })
+  }
+
   const repTip = repRange && set.reps > 0 && currentType !== 'warmup' ? getRepTip(set.reps, repRange) : null
 
   const isWarmup = currentType === 'warmup'
+  const label = SET_TYPE_LABEL[currentType] || String(index + 1)
+  const spot = set.spotReps ?? 0
 
   return (
     <div
       className={`border-l-2 rounded-r-md pl-1 ${set.done ? 'opacity-50' : ''} ${isWarmup ? 'border-sky-400/60 bg-sky-400/[0.05]' : 'border-transparent'}`}
     >
-      <div className="flex items-center gap-2 py-1.5">
+      <div className="flex items-center gap-1.5 py-1.5">
         <button
           onClick={cycleType}
-          title={currentType}
+          title={set.side ? `${currentType} · ${set.side}` : currentType}
           className={`text-center text-[10px] font-bold font-heading ${SET_TYPE_CLASS[currentType]} hover:opacity-80`}
         >
-          {SET_TYPE_LABEL[currentType] || String(index + 1)}
+          {set.side ? (
+            <>
+              <span className="block leading-tight">{label}</span>
+              <span className="block text-[8px] leading-none opacity-70">{SIDE_LABEL[set.side]}</span>
+            </>
+          ) : (
+            label
+          )}
         </button>
         <input
           type="text"
@@ -104,8 +121,30 @@ export function SetRow({ index, set, repRange, onChange, onDelete }: Props) {
           onChange={(e) => handleRepsChange(e.target.value)}
           onBlur={handleRepsBlur}
           placeholder="Reps"
-          className="w-16 bg-white/[0.04] border border-white/[0.08] rounded-lg px-2 py-1.5 text-sm text-center focus:outline-none focus:border-brand/40 focus:bg-white/[0.06]"
+          className="w-14 bg-white/[0.04] border border-white/[0.08] rounded-lg px-2 py-1.5 text-sm text-center focus:outline-none focus:border-brand/40 focus:bg-white/[0.06]"
         />
+        {isWarmup ? (
+          <span className="w-8" aria-hidden="true" />
+        ) : (
+          // The native picker is invisible on top of the chip, so a tap opens it while the chip shows the value.
+          <div
+            className={`relative w-8 h-7 flex items-center justify-center rounded text-[11px] font-bold font-heading ${spot ? 'bg-violet-400/15 text-violet-300' : 'text-white/20'}`}
+          >
+            <span aria-hidden="true">{spot ? `+${spot}` : '+'}</span>
+            <select
+              aria-label="Spot reps"
+              value={spot}
+              onChange={(e) => handleSpotChange(e.target.value)}
+              className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
+            >
+              {SPOT_OPTIONS.map((n) => (
+                <option key={n} value={n}>
+                  {n === 0 ? 'No spot reps' : `+${n} spot rep${n > 1 ? 's' : ''}`}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
         <input
           type="text"
           inputMode="decimal"
@@ -113,7 +152,7 @@ export function SetRow({ index, set, repRange, onChange, onDelete }: Props) {
           onChange={(e) => handleWeightChange(e.target.value)}
           onBlur={handleWeightBlur}
           placeholder="Weight"
-          className="w-20 bg-white/[0.04] border border-white/[0.08] rounded-lg px-2 py-1.5 text-sm text-center focus:outline-none focus:border-brand/40 focus:bg-white/[0.06]"
+          className="w-18 bg-white/[0.04] border border-white/[0.08] rounded-lg px-2 py-1.5 text-sm text-center focus:outline-none focus:border-brand/40 focus:bg-white/[0.06]"
         />
         <button
           onClick={() => onChange({ ...set, unit: set.unit === 'kg' ? 'lbs' : 'kg' })}

@@ -15,6 +15,7 @@ import { FormField } from '../form-field/form-field'
 import { Modal } from '../modal/modal'
 import { MuscleTags } from '../muscle-tags/muscle-tags'
 import { SectionHeader } from '../section-header/section-header'
+import { UnilateralToggle } from '../unilateral-toggle/unilateral-toggle'
 import { ProgressionChart } from './progression-chart'
 
 interface Props {
@@ -320,6 +321,8 @@ function EditForm({ form, fileInputRef, onAddImages, onSave, onCancel }: EditFor
           </button>
         </div>
       </div>
+
+      <UnilateralToggle value={form.unilateral} onChange={form.setUnilateral} />
 
       <div>
         <label className="label-caption block mb-2">Images</label>

@@ -4,11 +4,12 @@ import { Download, Dumbbell, Share2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { Button } from '../../../../components/button/button'
 import { Modal } from '../../../../components/modal/modal'
-import type { Exercise, SavedPlan, Session } from '../../../../types'
+import type { Exercise, SavedPlan, Session, SetEntry } from '../../../../types'
 import { exportImageFile } from '../../../../utils/fileExport'
-import { formatDate, formatTimer } from '../../../../utils/format'
+import { formatDate, formatSet, formatTimer } from '../../../../utils/format'
 import { detectPattern, dismissPattern } from '../../../../utils/patternDetection'
 import { calculatePR } from '../../../../utils/pr'
+import { setNumbers } from '../../../../utils/sets'
 import { PRConfetti } from '../pr-confetti/pr-confetti'
 
 interface Props {
@@ -24,6 +25,11 @@ interface Props {
 
 function totalVolume(session: Session): number {
   return session.entries.reduce((sum, e) => sum + e.sets.reduce((s2, set) => s2 + set.reps * set.weight, 0), 0)
+}
+
+function formatSetList(sets: SetEntry[]): string {
+  const numbers = setNumbers(sets)
+  return sets.map((s, i) => `${numbers[i]}. ${formatSet(s)}`).join('  ')
 }
 
 function getAccentColor(): string {
@@ -44,7 +50,8 @@ function drawSummaryCard(
 
   const exerciseLines = session.entries.flatMap((e) => {
     const ex = exercises.find((x) => x.id === e.exerciseId)
-    return [ex?.name ?? 'Unknown', ...e.sets.map((s, i) => `  ${i + 1}.  ${s.reps} × ${s.weight}${s.unit}`)]
+    const numbers = setNumbers(e.sets)
+    return [ex?.name ?? 'Unknown', ...e.sets.map((s, i) => `  ${numbers[i]}.  ${formatSet(s, ' × ')}`)]
   })
 
   const H = headerH + exerciseLines.length * LINE_H + PADDING * 2 + 40
@@ -189,9 +196,7 @@ export function WorkoutSummaryModal({
                     </span>
                   )}
                 </div>
-                <p className="text-[11px] text-white/40 mt-0.5">
-                  {e.sets.map((s, i) => `${i + 1}. ${s.reps}×${s.weight}${s.unit}`).join('  ')}
-                </p>
+                <p className="text-[11px] text-white/40 mt-0.5">{formatSetList(e.sets)}</p>
               </div>
             )
           })}
