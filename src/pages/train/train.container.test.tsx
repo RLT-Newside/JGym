@@ -1,6 +1,7 @@
-import { screen } from '@testing-library/react'
+import { Capacitor } from '@capacitor/core'
+import { screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { renderWithAppData } from '../../test/render-with-app-data'
 import type { Exercise, SavedPlan, Session } from '../../types'
 import { TrainContainer } from './train.container'
@@ -223,5 +224,36 @@ describe('TrainContainer', () => {
     const actionBar = finishBtn.closest('.above-nav')
     expect(actionBar).not.toBeNull()
     expect(actionBar?.classList.contains('z-50')).toBe(false)
+  })
+})
+
+describe('TrainContainer lock screen notification', () => {
+  afterEach(() => {
+    vi.restoreAllMocks()
+    delete (window as unknown as { Capacitor?: unknown }).Capacitor
+  })
+
+  it('asks for the notification permission and shows the session when training starts', async () => {
+    vi.spyOn(Capacitor, 'isNativePlatform').mockReturnValue(true)
+    const plugin = {
+      update: vi.fn(async () => ({ shown: true })),
+      clear: vi.fn(async () => {}),
+      requestPermission: vi.fn(async () => ({ granted: true })),
+    }
+    ;(window as unknown as { Capacitor: unknown }).Capacitor = {
+      isNativePlatform: () => true,
+      Plugins: { WorkoutNotification: plugin },
+    }
+    renderWithAppData(<TrainContainer />)
+
+    await userEvent.type(screen.getByPlaceholderText(/Session label/), 'Push Day')
+    await userEvent.click(screen.getByText('Start Training'))
+
+    expect(plugin.requestPermission).toHaveBeenCalledTimes(1)
+    await waitFor(() =>
+      expect(plugin.update).toHaveBeenCalledWith(
+        expect.objectContaining({ title: 'Push Day', text: 'No exercises yet' }),
+      ),
+    )
   })
 })

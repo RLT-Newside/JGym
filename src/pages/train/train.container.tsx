@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useAppData } from '../../context/app-data'
 import { useMediaSession } from '../../hooks/useMediaSession'
 import { useActiveSession } from '../../hooks/useSession'
+import { useWorkoutNotification } from '../../hooks/useWorkoutNotification'
 import type { Exercise, SavedPlan, Session, SessionExerciseEntry, SetEntry } from '../../types'
 import { calculatePR } from '../../utils/pr'
 import { expandForSides, matchSides } from '../../utils/sets'
@@ -30,6 +31,7 @@ export function TrainContainer() {
   } = useAppData()
   const { active, elapsed, startSession, updateEntries, finishSession, cancelSession } = useActiveSession()
   const media = useMediaSession(!!active)
+  const notification = useWorkoutNotification(active, exercises, sessions)
 
   useEffect(() => {
     setActiveSessionRunning(!!active)
@@ -59,6 +61,7 @@ export function TrainContainer() {
     }
     celebratedRef.current = new Set()
     setLabel('')
+    notification.requestPermission()
   }
 
   const handleStartFromPlanDay = (plan: SavedPlan, dayIndex: number) => {
@@ -79,6 +82,7 @@ export function TrainContainer() {
     })
     celebratedRef.current = new Set()
     setDayPickerPlan(null)
+    notification.requestPermission()
   }
 
   const handleAddExercise = (exercise: Exercise) => {
