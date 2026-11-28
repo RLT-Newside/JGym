@@ -29,7 +29,7 @@ jobs:
       - run: npm ci
 
       - name: Biome check
-        run: npx biome check src/
+        run: npx biome check src/ server/
 
       - name: TypeScript check
         run: npx tsc -b
@@ -39,6 +39,25 @@ jobs:
 
       - name: Vite build
         run: npx vite build
+
+  server-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build sync server image
+        run: docker build -f server/Dockerfile -t jgym-sync:ci .
+
+      - name: Smoke test sync server
+        env:
+          TOKEN: ci-token-0123456789abcdef
+        run: |
+          docker run -d --name jgym-sync -p 8080:8080 -e JGYM_TOKEN=$TOKEN jgym-sync:ci
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:8080/health && break; sleep 1; done
+          curl -sf -o /dev/null -X PUT -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
+            --data '{"gym_sessions":[]}' http://127.0.0.1:8080/api/snapshot
+          curl -sf -H "Authorization: Bearer $TOKEN" http://127.0.0.1:8080/metrics | grep -q '^jgym_sessions 0$'
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/metrics)" = 401
 
   release:
     if: github.event_name == 'push'
@@ -85,7 +104,7 @@ jobs:
         if: steps.release_check.outputs.exists == 'false'
         id: code_changes
         run: |
-          CHANGED=$(git diff --name-only HEAD~1 HEAD | grep -v -E '^\.(github|gitignore)|^(README|LICENSE|PRIVACY|THIRD_PARTY|CHANGELOG|fdroid|fastlane|graphify|supporter-hashes|biome|\.nvmrc)' | grep -v '\.md$' | head -1)
+          CHANGED=$(git diff --name-only HEAD~1 HEAD | grep -v -E '^\.(github|gitignore)|^(README|LICENSE|PRIVACY|THIRD_PARTY|CHANGELOG|fdroid|fastlane|graphify|supporter-hashes|biome|\.nvmrc|server/)' | grep -v '\.md$' | head -1)
           if [ -z "$CHANGED" ]; then
             echo "skip=true" >> $GITHUB_OUTPUT
           else

@@ -7,9 +7,9 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "check": "biome check src/",
-    "lint": "biome lint src/",
-    "format": "biome format --write src/",
+    "check": "biome check src/ server/",
+    "lint": "biome lint src/ server/",
+    "format": "biome format --write src/ server/",
     "preview": "vite preview",
     "android": "npm run build && npx cap sync android",
     "android:open": "npx cap open android",

@@ -1,0 +1,9 @@
+{
+  "name": "jgym-sync",
+  "private": true,
+  "description": "JGym homelab sync server: backups, Prometheus metrics and history for Grafana",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
