@@ -16,6 +16,8 @@ const SET_TYPE_CLASS: Record<SetType, string> = {
 const SIDE_LABEL = { left: 'L', right: 'R' } as const
 const SPOT_OPTIONS = [0, 1, 2, 3, 4, 5]
 
+const formatNumber = (n: number) => (n ? String(n) : '')
+
 interface Props {
   /** Zero-based position of the set among the sets on its side. */
   index: number
@@ -40,42 +42,38 @@ function getRepTip(reps: number, rangeStr: string): { text: string; type: 'succe
 }
 
 export function SetRow({ index, set, repRange, onChange, onDelete }: Props) {
-  const [weightText, setWeightText] = useState(set.weight ? String(set.weight) : '')
-  const [repsText, setRepsText] = useState(set.reps ? String(set.reps) : '')
+  // Typed text is kept only until the field is left, so input like "72." survives typing.
+  // The rest of the time the fields show the set itself: rows are keyed by position, so a
+  // row is handed a different set when one above it is deleted or inserted.
+  const [weightDraft, setWeightDraft] = useState<string | null>(null)
+  const [repsDraft, setRepsDraft] = useState<string | null>(null)
+  const weightText = weightDraft ?? formatNumber(set.weight)
+  const repsText = repsDraft ?? formatNumber(set.reps)
 
   const handleWeightChange = (val: string) => {
     const normalized = val.replace(',', '.')
-    setWeightText(normalized)
+    setWeightDraft(normalized)
     const n = parseFloat(normalized)
     if (!Number.isNaN(n)) onChange({ ...set, weight: n })
   }
 
   const handleWeightBlur = () => {
     const n = parseFloat(weightText)
-    if (!Number.isNaN(n)) {
-      setWeightText(String(n))
-      onChange({ ...set, weight: n })
-    } else {
-      setWeightText('')
-      onChange({ ...set, weight: 0 })
-    }
+    setWeightDraft(null)
+    onChange({ ...set, weight: Number.isNaN(n) ? 0 : n })
   }
 
   const handleRepsChange = (val: string) => {
-    setRepsText(val)
+    setRepsDraft(val)
     const n = parseInt(val, 10)
     if (!Number.isNaN(n)) onChange({ ...set, reps: n, done: n > 0 })
   }
 
   const handleRepsBlur = () => {
     const n = parseInt(repsText, 10)
-    if (!Number.isNaN(n)) {
-      setRepsText(String(n))
-      onChange({ ...set, reps: n, done: n > 0 })
-    } else {
-      setRepsText('')
-      onChange({ ...set, reps: 0, done: false })
-    }
+    const reps = Number.isNaN(n) ? 0 : n
+    setRepsDraft(null)
+    onChange({ ...set, reps, done: reps > 0 })
   }
 
   const currentType: SetType = set.type ?? 'normal'

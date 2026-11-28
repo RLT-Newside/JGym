@@ -1,10 +1,41 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { useState } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 import type { SetEntry } from '../../../../types'
 import { SetRow } from './set-row'
 
 const baseSet: SetEntry = { reps: 0, weight: 50, unit: 'kg' }
+
+// A row whose changes are kept, like inside an exercise entry.
+function EditableRow({ initial }: { initial: SetEntry }) {
+  const [set, setSet] = useState(initial)
+  return <SetRow index={0} set={set} onChange={setSet} onDelete={vi.fn()} />
+}
+
+describe('SetRow fields follow the set', () => {
+  it('shows the set it is given, not the one it showed before', () => {
+    const { rerender } = render(
+      <SetRow index={0} set={{ reps: 6, weight: 110, unit: 'kg' }} onChange={vi.fn()} onDelete={vi.fn()} />,
+    )
+
+    rerender(<SetRow index={0} set={{ reps: 7, weight: 120, unit: 'kg' }} onChange={vi.fn()} onDelete={vi.fn()} />)
+
+    expect(screen.getByPlaceholderText('Reps')).toHaveValue('7')
+    expect(screen.getByPlaceholderText('Weight')).toHaveValue('120')
+  })
+
+  it('keeps a half-typed weight until the field is left', async () => {
+    render(<EditableRow initial={{ reps: 8, weight: 0, unit: 'kg' }} />)
+    const weight = screen.getByPlaceholderText('Weight')
+
+    await userEvent.type(weight, '72,')
+    expect(weight).toHaveValue('72.')
+
+    await userEvent.tab()
+    expect(weight).toHaveValue('72')
+  })
+})
 
 describe('SetRow done state', () => {
   it('marks the set done when reps are entered', async () => {
