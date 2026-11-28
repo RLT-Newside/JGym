@@ -1,0 +1,21 @@
+# Data sources of the JGym dashboard: Prometheus for current values, the sync server itself
+# (Infinity plugin) for the history with real dates.
+apiVersion: 1
+
+datasources:
+  - name: JGym Prometheus
+    uid: jgym-prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+
+  - name: JGym Sync
+    uid: jgym-sync
+    type: yesoreyeram-infinity-datasource
+    url: http://jgym-sync:8080
+    jsonData:
+      auth_method: bearerToken
+      allowedHosts:
+        - http://jgym-sync:8080
+    secureJsonData:
+      bearerToken: ${JGYM_READ_TOKEN}

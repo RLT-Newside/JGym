@@ -1,0 +1,14 @@
+# Keeps the GitHub Actions of the workflows current, including the actions pinned to commits.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    # One pull request per week for all action updates.
+    groups:
+      actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: ci

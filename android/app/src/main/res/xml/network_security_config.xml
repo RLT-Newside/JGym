@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- The homelab sync server is usually reached over plain http on the home network or through
+         Tailscale, at an address the user enters. Every other connection of the app uses https. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

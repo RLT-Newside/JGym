@@ -1,0 +1,20 @@
+# JGym homelab sync server on its own.
+#   cp server/.env.example server/.env    # then fill in the tokens
+#   docker compose -f server/docker-compose.yml up -d --build
+# For Prometheus and Grafana next to it, see server/monitoring/.
+services:
+  jgym-sync:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    image: jgym-sync:local
+    container_name: jgym-sync
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file: .env
+    volumes:
+      - jgym-data:/data
+
+volumes:
+  jgym-data:

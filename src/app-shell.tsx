@@ -9,6 +9,7 @@ import { SettingsModal } from './components/settings-modal/settings-modal'
 import { UpdateBanner } from './components/update-banner/update-banner'
 import { useAppData } from './context/app-data'
 import { STORAGE_KEYS } from './data/storage'
+import { useHomelabSync } from './hooks/useHomelabSync'
 import { useKeyboardAvoidance } from './hooks/useKeyboardAvoidance'
 import { useKeyboardVisible } from './hooks/useKeyboardVisible'
 import { useUpdateCheck } from './hooks/useUpdateCheck'
@@ -47,6 +48,7 @@ export function AppShell() {
   } = useAppData()
 
   const { update, checkNow, checking } = useUpdateCheck()
+  const homelabSync = useHomelabSync(sessions)
   const [updateDialogOpen, setUpdateDialogOpen] = useState(true)
   const keyboardVisible = useKeyboardVisible()
   useKeyboardAvoidance()
@@ -143,6 +145,7 @@ export function AppShell() {
         onEnterDemo={enterDemo}
         onExitDemo={exitDemo}
         onToggleDemoPremium={toggleDemoPremium}
+        homelabSync={homelabSync}
       />
 
       <Modal open={!!sharedImport} onClose={() => setSharedImport(null)} title="Import Backup">

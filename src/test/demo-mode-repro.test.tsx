@@ -141,6 +141,15 @@ describe('each tab + exercise detail with demo data', () => {
           onEnterDemo={vi.fn()}
           onExitDemo={vi.fn()}
           onToggleDemoPremium={vi.fn()}
+          homelabSync={{
+            config: null,
+            state: {},
+            syncing: false,
+            saveConfig: vi.fn(),
+            syncNow: vi.fn(async () => {}),
+            checkServer: vi.fn(),
+            downloadBackup: vi.fn(),
+          }}
         />,
         { ...d, demoMode: true, isSupporter: true },
       ),

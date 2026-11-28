@@ -1,0 +1,50 @@
+# The whole setup to try out or run as is: sync server, Prometheus and Grafana with the JGym dashboard.
+#   cd server/monitoring
+#   printf 'JGYM_TOKEN=%s\nJGYM_READ_TOKEN=%s\n' "$(openssl rand -hex 32)" "$(openssl rand -hex 32)" > .env
+#   docker compose up -d --build
+# Grafana: http://localhost:3000 (admin / admin), dashboard "JGym". The app connects to port 8080.
+services:
+  jgym-sync:
+    build:
+      context: ../..
+      dockerfile: server/Dockerfile
+    image: jgym-sync:local
+    restart: unless-stopped
+    environment:
+      JGYM_TOKEN: ${JGYM_TOKEN:?set JGYM_TOKEN in .env}
+      JGYM_READ_TOKEN: ${JGYM_READ_TOKEN:?set JGYM_READ_TOKEN in .env}
+    ports:
+      - "8080:8080"
+    volumes:
+      - jgym-data:/data
+
+  prometheus:
+    image: prom/prometheus:v3.7.3
+    restart: unless-stopped
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    secrets:
+      - jgym_read_token
+
+  grafana:
+    image: grafana/grafana:12.2.1
+    restart: unless-stopped
+    environment:
+      GF_PLUGINS_PREINSTALL: yesoreyeram-infinity-datasource
+      JGYM_READ_TOKEN: ${JGYM_READ_TOKEN}
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+
+secrets:
+  jgym_read_token:
+    environment: JGYM_READ_TOKEN
+
+volumes:
+  jgym-data:
+  prometheus-data:
+  grafana-data:

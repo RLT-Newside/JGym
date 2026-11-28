@@ -1,0 +1,51 @@
+name: Sync server image
+
+# Publishes the homelab sync server to GitHub Container Registry whenever it changes on main:
+#   ghcr.io/<owner>/jgym-sync:latest and :sha-<commit>
+on:
+  push:
+    branches: [main]
+    paths:
+      - "server/**"
+      - "src/types/**"
+      - ".github/workflows/server-image.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # arm64 too, for homelabs on a Raspberry Pi; the image has no native code, so emulation only runs the RUN step.
+      # Pinned to commits: this job can publish packages, so a moved tag must not change what runs here.
+      - uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - name: Log in to GitHub Container Registry
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: echo "$TOKEN" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+
+      - name: Build and push
+        run: |
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/jgym-sync"
+          SHA="${GITHUB_SHA::7}"
+          docker buildx build \
+            --platform linux/amd64,linux/arm64 \
+            --file server/Dockerfile \
+            --build-arg "JGYM_VERSION=$SHA" \
+            --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
+            --label "org.opencontainers.image.description=JGym homelab sync server" \
+            --tag "$IMAGE:latest" \
+            --tag "$IMAGE:sha-$SHA" \
+            --push \
+            .

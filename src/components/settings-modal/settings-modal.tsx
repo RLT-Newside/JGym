@@ -22,10 +22,11 @@ import {
   X,
 } from 'lucide-react'
 import { useRef, useState } from 'react'
-import { STORAGE_KEYS } from '../../data/storage'
+import type { HomelabSync } from '../../hooks/useHomelabSync'
 import type { Theme } from '../../hooks/useTheme'
 import type { CheckResult } from '../../hooks/useUpdateCheck'
 import type { Exercise } from '../../types'
+import { collectBackup } from '../../utils/backup'
 import { exportJsonFile } from '../../utils/fileExport'
 import {
   DEFAULT_REP_RANGES,
@@ -35,6 +36,7 @@ import {
   validateRepRangeEntry,
 } from '../../utils/progression'
 import { Button } from '../button/button'
+import { HomelabSyncSection } from '../homelab-sync/homelab-sync-section'
 import { Modal } from '../modal/modal'
 
 declare const __APP_VERSION__: string
@@ -172,6 +174,7 @@ interface Props {
   onEnterDemo: () => void
   onExitDemo: () => void
   onToggleDemoPremium: () => void
+  homelabSync: HomelabSync
 }
 
 export function SettingsModal({
@@ -195,6 +198,7 @@ export function SettingsModal({
   onEnterDemo,
   onExitDemo,
   onToggleDemoPremium,
+  homelabSync,
 }: Props) {
   const fileRef = useRef<HTMLInputElement>(null)
   const exFileRef = useRef<HTMLInputElement>(null)
@@ -212,19 +216,8 @@ export function SettingsModal({
   }
 
   const handleExport = async () => {
-    const data: Record<string, unknown> = {}
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i)
-      if (key?.startsWith('gym_') && key !== STORAGE_KEYS.aiFoodConfig) {
-        try {
-          data[key] = JSON.parse(localStorage.getItem(key)!)
-        } catch {
-          data[key] = localStorage.getItem(key)
-        }
-      }
-    }
     const date = new Date().toISOString().split('T')[0]
-    await exportJsonFile(data, `jgym-backup-${date}.json`, 'JGym Backup')
+    await exportJsonFile(collectBackup(), `jgym-backup-${date}.json`, 'JGym Backup')
   }
 
   const handleFileSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -252,6 +245,12 @@ export function SettingsModal({
     onImport(importData, mode)
     setImportData(null)
     onClose()
+  }
+
+  const handleRestoreFromServer = (data: Record<string, unknown>, mode: 'merge' | 'replace') => {
+    onImport(data, mode)
+    // onImport only re-syncs exercises/sessions state; reload so every gym_* key re-initializes.
+    window.location.reload()
   }
 
   const handleExportExercises = async () => {
@@ -387,6 +386,8 @@ export function SettingsModal({
             </div>
           </div>
         )}
+
+        <HomelabSyncSection sync={homelabSync} demoMode={demoMode} onRestore={handleRestoreFromServer} />
 
         <div>
           <h3 className="text-xs text-white/40 uppercase tracking-wider mb-3">Exercises Only</h3>

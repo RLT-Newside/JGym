@@ -38,3 +38,7 @@ android/build/
 
 # graphify cache (contains absolute local paths)
 graphify-out/cache/
+
+# Homelab sync server secrets
+server/.env
+server/monitoring/.env

@@ -26,7 +26,7 @@ Every open PR must stay rebased on `origin/main`. Before merging — and wheneve
 ## Pre-push Checks
 
 Before every `git push`, run these and fix any failures:
-1. `npx biome check src/` — must pass with 0 errors
+1. `npx biome check src/ server/` — must pass with 0 errors
 2. `node node_modules/typescript/lib/tsc.js -b` — must compile clean
 
 Never push code that fails biome or tsc.
