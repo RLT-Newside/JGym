@@ -31,8 +31,17 @@ export function formatFullDate(dateStr: string): string {
   })
 }
 
+const SIDE_PREFIX = { left: 'L ', right: 'R ' } as const
+
+/** "7+2×80kg" for a set with spot reps, "L 8×20kg" for one side of a unilateral set. */
+export function formatSet(set: SetEntry, separator = '×'): string {
+  const side = set.side ? SIDE_PREFIX[set.side] : ''
+  const spot = set.spotReps ? `+${set.spotReps}` : ''
+  return `${side}${set.reps}${spot}${separator}${set.weight}${set.unit}`
+}
+
 export function formatSetsSummary(sets: SetEntry[]): string {
-  return sets.map((s) => `${s.reps}×${s.weight}${s.unit}`).join(', ')
+  return sets.map((s) => formatSet(s)).join(', ')
 }
 
 export function formatTimer(seconds: number): string {

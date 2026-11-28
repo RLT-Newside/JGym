@@ -5,6 +5,7 @@ import { BodyMap } from '../../../../components/body-map/body-map'
 import { Button } from '../../../../components/button/button'
 import { FormField } from '../../../../components/form-field/form-field'
 import { Modal } from '../../../../components/modal/modal'
+import { UnilateralToggle } from '../../../../components/unilateral-toggle/unilateral-toggle'
 import { useExerciseForm } from '../../../../hooks/useExerciseForm'
 import type { Exercise } from '../../../../types'
 import { resizeImageFile } from '../../../../utils/imageResize'
@@ -121,6 +122,8 @@ export function ExerciseForm({ open, onClose, onSave, exercise }: Props) {
             </button>
           </div>
         </div>
+
+        <UnilateralToggle value={form.unilateral} onChange={form.setUnilateral} />
 
         <div>
           <label className="label-caption block mb-2">Images</label>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatDate, formatRelativeDate, formatSetsSummary, formatTimer, todayISO } from './format'
+import { formatDate, formatRelativeDate, formatSet, formatSetsSummary, formatTimer, todayISO } from './format'
 
 describe('formatTimer', () => {
   it('formats seconds under one hour as MM:SS', () => {
@@ -36,6 +36,39 @@ describe('formatSetsSummary', () => {
 
   it('handles lbs unit', () => {
     expect(formatSetsSummary([{ reps: 5, weight: 135, unit: 'lbs' }])).toBe('5×135lbs')
+  })
+
+  it('shows spot reps and sides of each set', () => {
+    expect(
+      formatSetsSummary([
+        { reps: 7, weight: 80, unit: 'kg', spotReps: 2 },
+        { reps: 8, weight: 20, unit: 'kg', side: 'left' },
+        { reps: 7, weight: 20, unit: 'kg', side: 'right' },
+      ]),
+    ).toBe('7+2×80kg, L 8×20kg, R 7×20kg')
+  })
+})
+
+describe('formatSet', () => {
+  it('formats a plain set', () => {
+    expect(formatSet({ reps: 10, weight: 60, unit: 'kg' })).toBe('10×60kg')
+  })
+
+  it('appends spot reps to the own reps', () => {
+    expect(formatSet({ reps: 7, weight: 80, unit: 'kg', spotReps: 2 })).toBe('7+2×80kg')
+  })
+
+  it('leaves out zero spot reps', () => {
+    expect(formatSet({ reps: 7, weight: 80, unit: 'kg', spotReps: 0 })).toBe('7×80kg')
+  })
+
+  it('prefixes the side of a unilateral set', () => {
+    expect(formatSet({ reps: 8, weight: 20, unit: 'kg', side: 'left' })).toBe('L 8×20kg')
+    expect(formatSet({ reps: 6, weight: 20, unit: 'kg', side: 'right', spotReps: 1 })).toBe('R 6+1×20kg')
+  })
+
+  it('takes a custom separator', () => {
+    expect(formatSet({ reps: 7, weight: 80, unit: 'kg', spotReps: 2 }, ' × ')).toBe('7+2 × 80kg')
   })
 })
 

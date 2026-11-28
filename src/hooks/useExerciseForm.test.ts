@@ -60,6 +60,25 @@ describe('useExerciseForm', () => {
     expect(built.description).toBeUndefined()
   })
 
+  it('initializes unilateral from the exercise', () => {
+    expect(renderHook(() => useExerciseForm({ ...base, unilateral: true })).result.current.unilateral).toBe(true)
+    expect(renderHook(() => useExerciseForm(null)).result.current.unilateral).toBe(false)
+  })
+
+  it('buildExercise saves unilateral when switched on and omits it when off', () => {
+    const { result } = renderHook(() => useExerciseForm(base))
+    expect(result.current.buildExercise().unilateral).toBeUndefined()
+    act(() => result.current.setUnilateral(true))
+    expect(result.current.buildExercise().unilateral).toBe(true)
+  })
+
+  it('reset restores unilateral', () => {
+    const { result } = renderHook(() => useExerciseForm({ ...base, unilateral: true }))
+    act(() => result.current.setUnilateral(false))
+    act(() => result.current.reset())
+    expect(result.current.unilateral).toBe(true)
+  })
+
   it('buildExercise omits defaultWarmup when false', () => {
     const { result } = renderHook(() => useExerciseForm({ ...base, defaultWarmup: false }))
     const built = result.current.buildExercise()

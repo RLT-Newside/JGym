@@ -17,6 +17,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(MediaBridgePlugin.class);
         registerPlugin(ImportBridgePlugin.class);
         registerPlugin(AppUpdatePlugin.class);
+        registerPlugin(WorkoutNotificationPlugin.class);
         super.onCreate(savedInstanceState);
 
         ImportBridgePlugin.captureIntent(getIntent(), this);

@@ -4,9 +4,10 @@ import { ArrowLeftRight, Check, CheckCircle2, ChevronDown, ChevronUp, Pencil, Pl
 import { useRef, useState } from 'react'
 import { ConfirmDialog } from '../../../../components/confirm-dialog/confirm-dialog'
 import type { Exercise, Session, SessionExerciseEntry, SetEntry } from '../../../../types'
-import { formatSetsSummary } from '../../../../utils/format'
+import { formatSet, formatSetsSummary } from '../../../../utils/format'
 import { calculatePR, formatPR, getLastSession } from '../../../../utils/pr'
 import { isValidRepString } from '../../../../utils/progression'
+import { setNumbers, addSet as withAddedSet } from '../../../../utils/sets'
 import { SetRow } from '../set-row/set-row'
 
 interface Props {
@@ -40,23 +41,12 @@ export function ExerciseEntryComponent({
   const repRangeInputRef = useRef<HTMLInputElement>(null)
   const lastSession = getLastSession(exercise.id, sessions, exercise.progressResetAt)
   const pr = calculatePR(exercise.id, sessions, exercise.progressResetAt)
+  const numbers = setNumbers(entry.sets)
 
   const addSet = (type?: 'warmup') => {
-    const lastSet = entry.sets[entry.sets.length - 1]
-    const newSet: SetEntry = lastSet
-      ? { reps: lastSet.reps, weight: lastSet.weight, unit: lastSet.unit, type: type ?? lastSet.type }
-      : { reps: 0, weight: 0, unit: 'kg', type }
-    if (type === 'warmup') {
-      const firstWorkingIdx = entry.sets.findIndex((s) => s.type !== 'warmup')
-      const insertAt = firstWorkingIdx === -1 ? entry.sets.length : firstWorkingIdx
-      const sets = [...entry.sets]
-      sets.splice(insertAt, 0, newSet)
-      onChange({ ...entry, sets })
-      if (!exercise.defaultWarmup && onUpdateExercise) {
-        setWarmupDefaultPrompt(true)
-      }
-    } else {
-      onChange({ ...entry, sets: [...entry.sets, newSet] })
+    onChange({ ...entry, sets: withAddedSet(entry.sets, exercise, type) })
+    if (type === 'warmup' && !exercise.defaultWarmup && onUpdateExercise) {
+      setWarmupDefaultPrompt(true)
     }
   }
 
@@ -167,9 +157,7 @@ export function ExerciseEntryComponent({
       <div className="flex items-center gap-3 mb-2">
         {pr && <p className="text-[10px] text-brand/60">PR: {formatPR(pr)}</p>}
         {lastSession && (
-          <p className="text-[10px] text-white/40">
-            Last: {lastSession.sets.map((s) => `${s.reps}×${s.weight}${s.unit}`).join(' / ')}
-          </p>
+          <p className="text-[10px] text-white/40">Last: {lastSession.sets.map((s) => formatSet(s)).join(' / ')}</p>
         )}
         <div className="ml-auto flex items-center gap-1">
           {editingRepRange ? (
@@ -223,16 +211,17 @@ export function ExerciseEntryComponent({
         </div>
       </div>
 
-      <div className="flex items-center gap-2 mb-1 px-0">
+      <div className="flex items-center gap-1.5 mb-1 pl-1.5">
         <span className="w-10 text-center text-[10px] text-white/20">#</span>
-        <span className="w-16 text-center text-[10px] text-white/20">Reps</span>
-        <span className="w-20 text-center text-[10px] text-white/20">Weight</span>
+        <span className="w-14 text-center text-[10px] text-white/20">Reps</span>
+        <span className="w-8 text-center text-[10px] text-white/20">Spot</span>
+        <span className="w-18 text-center text-[10px] text-white/20">Weight</span>
       </div>
 
       {entry.sets.map((set, i) => (
         <SetRow
           key={i}
-          index={i}
+          index={numbers[i] - 1}
           set={set}
           repRange={entry.repRange}
           onChange={(s) => updateSet(i, s)}

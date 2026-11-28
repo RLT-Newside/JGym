@@ -11,6 +11,7 @@ export interface ExerciseFormState {
   description: string
   customImages: string[]
   defaultWarmup: boolean
+  unilateral: boolean
   selectionMode: 'primary' | 'secondary'
   canSave: boolean
   setName: (v: string) => void
@@ -18,6 +19,7 @@ export interface ExerciseFormState {
   setDescription: (v: string) => void
   setCustomImages: React.Dispatch<React.SetStateAction<string[]>>
   setDefaultWarmup: (v: boolean) => void
+  setUnilateral: (v: boolean) => void
   setSelectionMode: (v: 'primary' | 'secondary') => void
   handleToggleMuscle: (muscle: MuscleGroup) => void
   buildExercise: () => Exercise
@@ -34,6 +36,7 @@ export function useExerciseForm(exercise: Exercise | null | undefined): Exercise
   const [description, setDescription] = useState(exercise?.description ?? '')
   const [customImages, setCustomImages] = useState<string[]>(exercise?.customImages ?? [])
   const [defaultWarmup, setDefaultWarmup] = useState(exercise?.defaultWarmup ?? false)
+  const [unilateral, setUnilateral] = useState(exercise?.unilateral ?? false)
   const [selectionMode, setSelectionMode] = useState<'primary' | 'secondary'>('primary')
 
   const handleToggleMuscle = useCallback(
@@ -70,9 +73,10 @@ export function useExerciseForm(exercise: Exercise | null | undefined): Exercise
       description: description.trim() || undefined,
       customImages: customImages.length > 0 ? customImages : undefined,
       defaultWarmup: defaultWarmup || undefined,
+      unilateral: unilateral || undefined,
       progressResetAt: exercise?.progressResetAt,
     }),
-    [exercise, name, primaryMuscles, secondaryMuscles, notes, description, customImages, defaultWarmup],
+    [exercise, name, primaryMuscles, secondaryMuscles, notes, description, customImages, defaultWarmup, unilateral],
   )
 
   const reset = useCallback(() => {
@@ -83,6 +87,7 @@ export function useExerciseForm(exercise: Exercise | null | undefined): Exercise
     setDescription(exercise?.description ?? '')
     setCustomImages(exercise?.customImages ?? [])
     setDefaultWarmup(exercise?.defaultWarmup ?? false)
+    setUnilateral(exercise?.unilateral ?? false)
     setSelectionMode('primary')
   }, [exercise])
 
@@ -94,6 +99,7 @@ export function useExerciseForm(exercise: Exercise | null | undefined): Exercise
     description,
     customImages,
     defaultWarmup,
+    unilateral,
     selectionMode,
     canSave: name.trim().length > 0,
     setName,
@@ -101,6 +107,7 @@ export function useExerciseForm(exercise: Exercise | null | undefined): Exercise
     setDescription,
     setCustomImages,
     setDefaultWarmup,
+    setUnilateral,
     setSelectionMode,
     handleToggleMuscle,
     buildExercise,

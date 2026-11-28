@@ -75,3 +75,34 @@ describe('SessionCard duration display', () => {
     expect(onEditDuration).toHaveBeenCalledWith('s1')
   })
 })
+
+describe('SessionCard set details', () => {
+  it('shows spot reps and the side of each unilateral set', async () => {
+    const session: Session = {
+      ...baseSession,
+      entries: [
+        {
+          exerciseId: 'e1',
+          sets: [
+            { reps: 7, weight: 80, unit: 'kg', spotReps: 2 },
+            { reps: 8, weight: 20, unit: 'kg', side: 'left' },
+            { reps: 7, weight: 20, unit: 'kg', side: 'right' },
+          ],
+        },
+      ],
+    }
+    render(
+      <SessionCard
+        session={session}
+        sessions={[session]}
+        exercises={exercises}
+        onDelete={vi.fn()}
+        onEditDuration={vi.fn()}
+      />,
+    )
+    await userEvent.click(screen.getByRole('button', { name: /push day/i }))
+    expect(screen.getByText('Set 1: 7+2 × 80kg')).toBeInTheDocument()
+    expect(screen.getByText('Set 1: L 8 × 20kg')).toBeInTheDocument()
+    expect(screen.getByText('Set 1: R 7 × 20kg')).toBeInTheDocument()
+  })
+})
