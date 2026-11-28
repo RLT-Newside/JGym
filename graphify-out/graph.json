@@ -2720,7 +2720,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_app",
-      "community": 0,
+      "community": 44,
       "norm_label": "app.tsx"
     },
     {
@@ -2730,7 +2730,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_app_app",
-      "community": 0,
+      "community": 44,
       "norm_label": "app()"
     },
     {
@@ -2780,7 +2780,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "body_map_body_map_bodymap",
-      "community": 9,
+      "community": 15,
       "norm_label": "bodymap()"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "button_button_test",
-      "community": 65,
+      "community": 3,
       "norm_label": "button.test.tsx"
     },
     {
@@ -2800,7 +2800,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "button_button",
-      "community": 65,
+      "community": 3,
       "norm_label": "button.tsx"
     },
     {
@@ -2810,7 +2810,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "button_button_props",
-      "community": 65,
+      "community": 3,
       "norm_label": "props"
     },
     {
@@ -2820,7 +2820,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "button_button_styles",
-      "community": 65,
+      "community": 3,
       "norm_label": "styles"
     },
     {
@@ -2830,7 +2830,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "button_button_button",
-      "community": 65,
+      "community": 3,
       "norm_label": "button()"
     },
     {
@@ -2890,7 +2890,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "error_boundary_error_boundary",
-      "community": 0,
+      "community": 70,
       "norm_label": "error-boundary.tsx"
     },
     {
@@ -2900,7 +2900,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "error_boundary_error_boundary_props",
-      "community": 0,
+      "community": 70,
       "norm_label": "props"
     },
     {
@@ -2910,7 +2910,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "error_boundary_error_boundary_state",
-      "community": 0,
+      "community": 70,
       "norm_label": "state"
     },
     {
@@ -2920,7 +2920,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "error_boundary_error_boundary_errorboundary",
-      "community": 0,
+      "community": 70,
       "norm_label": "errorboundary"
     },
     {
@@ -2930,7 +2930,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "error_boundary_error_boundary_errorboundary_getderivedstatefromerror",
-      "community": 0,
+      "community": 70,
       "norm_label": ".getderivedstatefromerror()"
     },
     {
@@ -2940,7 +2940,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "error_boundary_error_boundary_errorboundary_componentdidcatch",
-      "community": 0,
+      "community": 70,
       "norm_label": ".componentdidcatch()"
     },
     {
@@ -2950,7 +2950,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "error_boundary_error_boundary_errorboundary_render",
-      "community": 0,
+      "community": 35,
       "norm_label": ".render()"
     },
     {
@@ -2960,7 +2960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "exercise_detail_exercise_detail_test",
-      "community": 24,
+      "community": 73,
       "norm_label": "exercise-detail.test.tsx"
     },
     {
@@ -2970,7 +2970,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "exercise_detail_exercise_detail_test_mocklibraryentry",
-      "community": 24,
+      "community": 73,
       "norm_label": "{ mocklibraryentry }"
     },
     {
@@ -2980,7 +2980,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "exercise_detail_exercise_detail_test_base",
-      "community": 24,
+      "community": 73,
       "norm_label": "base"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "exercise_detail_exercise_detail_test_defaultprops",
-      "community": 24,
+      "community": 73,
       "norm_label": "defaultprops"
     },
     {
@@ -3010,7 +3010,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "exercise_detail_exercise_detail_props",
-      "community": 29,
+      "community": 65,
       "norm_label": "props"
     },
     {
@@ -3040,7 +3040,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "exercise_detail_exercise_detail_viewcontent",
-      "community": 24,
+      "community": 8,
       "norm_label": "viewcontent()"
     },
     {
@@ -3200,7 +3200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "modal_modal_test",
-      "community": 64,
+      "community": 12,
       "norm_label": "modal.test.tsx"
     },
     {
@@ -3210,7 +3210,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "modal_modal_test_get",
-      "community": 58,
+      "community": 33,
       "norm_label": "get()"
     },
     {
@@ -3220,7 +3220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "modal_modal",
-      "community": 64,
+      "community": 12,
       "norm_label": "modal.tsx"
     },
     {
@@ -3230,7 +3230,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "modal_modal_props",
-      "community": 64,
+      "community": 12,
       "norm_label": "props"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "modal_modal_modal",
-      "community": 64,
+      "community": 12,
       "norm_label": "modal()"
     },
     {
@@ -3500,7 +3500,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "privacy_consent_privacy_consent",
-      "community": 65,
+      "community": 3,
       "norm_label": "privacy-consent.tsx"
     },
     {
@@ -3510,7 +3510,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "privacy_consent_privacy_consent_props",
-      "community": 65,
+      "community": 3,
       "norm_label": "props"
     },
     {
@@ -3520,7 +3520,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "privacy_consent_privacy_consent_privacyconsent",
-      "community": 54,
+      "community": 3,
       "norm_label": "privacyconsent()"
     },
     {
@@ -3580,7 +3580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "settings_modal_settings_modal",
-      "community": 1,
+      "community": 58,
       "norm_label": "settings-modal.tsx"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "settings_modal_settings_modal_themes",
-      "community": 1,
+      "community": 58,
       "norm_label": "themes"
     },
     {
@@ -3610,7 +3610,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "settings_modal_settings_modal_props",
-      "community": 1,
+      "community": 58,
       "norm_label": "props"
     },
     {
@@ -3620,7 +3620,7 @@
       "source_location": "L177",
       "_origin": "ast",
       "id": "settings_modal_settings_modal_settingsmodal",
-      "community": 54,
+      "community": 58,
       "norm_label": "settingsmodal()"
     },
     {
@@ -3630,7 +3630,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "unilateral_toggle_unilateral_toggle",
-      "community": 29,
+      "community": 15,
       "norm_label": "unilateral-toggle.tsx"
     },
     {
@@ -3640,7 +3640,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "unilateral_toggle_unilateral_toggle_props",
-      "community": 29,
+      "community": 15,
       "norm_label": "props"
     },
     {
@@ -3650,7 +3650,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "unilateral_toggle_unilateral_toggle_unilateraltoggle",
-      "community": 29,
+      "community": 15,
       "norm_label": "unilateraltoggle()"
     },
     {
@@ -3690,7 +3690,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "context_app_data",
-      "community": 0,
+      "community": 44,
       "norm_label": "app-data.tsx"
     },
     {
@@ -3730,7 +3730,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "context_app_data_appdataprovider",
-      "community": 0,
+      "community": 44,
       "norm_label": "appdataprovider()"
     },
     {
@@ -3940,7 +3940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "freeexercisedb_index",
-      "community": 35,
+      "community": 64,
       "norm_label": "index.ts"
     },
     {
@@ -3950,7 +3950,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "freeexercisedb_index_loadlibrary",
-      "community": 35,
+      "community": 64,
       "norm_label": "loadlibrary()"
     },
     {
@@ -3960,7 +3960,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "freeexercisedb_index_findlibraryentry",
-      "community": 35,
+      "community": 64,
       "norm_label": "findlibraryentry()"
     },
     {
@@ -4000,7 +4000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "freeexercisedb_namealias",
-      "community": 58,
+      "community": 33,
       "norm_label": "namealias.ts"
     },
     {
@@ -4010,7 +4010,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "freeexercisedb_namealias_name_alias",
-      "community": 58,
+      "community": 33,
       "norm_label": "name_alias"
     },
     {
@@ -4020,7 +4020,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "freeexercisedb_namealias_getlibraryidforname",
-      "community": 58,
+      "community": 33,
       "norm_label": "getlibraryidforname()"
     },
     {
@@ -4150,7 +4150,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "data_storage",
-      "community": 1,
+      "community": 0,
       "norm_label": "storage.ts"
     },
     {
@@ -4160,7 +4160,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "data_storage_storage_keys",
-      "community": 1,
+      "community": 0,
       "norm_label": "storage_keys"
     },
     {
@@ -4170,7 +4170,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "data_storage_storagekey",
-      "community": 1,
+      "community": 0,
       "norm_label": "storagekey"
     },
     {
@@ -4210,7 +4210,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "data_store_isdemomode",
-      "community": 0,
+      "community": 44,
       "norm_label": "isdemomode()"
     },
     {
@@ -4400,7 +4400,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "hooks_usebackbutton_usebackbutton",
-      "community": 0,
+      "community": 44,
       "norm_label": "usebackbutton()"
     },
     {
@@ -4410,7 +4410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_useexerciseform_test",
-      "community": 15,
+      "community": 71,
       "norm_label": "useexerciseform.test.ts"
     },
     {
@@ -4420,7 +4420,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "hooks_useexerciseform_test_base",
-      "community": 15,
+      "community": 71,
       "norm_label": "base"
     },
     {
@@ -4430,7 +4430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_useexerciseform",
-      "community": 15,
+      "community": 71,
       "norm_label": "useexerciseform.ts"
     },
     {
@@ -4440,7 +4440,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "hooks_useexerciseform_exerciseformstate",
-      "community": 9,
+      "community": 71,
       "norm_label": "exerciseformstate"
     },
     {
@@ -4450,7 +4450,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "hooks_useexerciseform_useexerciseform",
-      "community": 15,
+      "community": 71,
       "norm_label": "useexerciseform()"
     },
     {
@@ -4560,7 +4560,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usekeyboardvisible_test",
-      "community": 44,
+      "community": 54,
       "norm_label": "usekeyboardvisible.test.ts"
     },
     {
@@ -4570,7 +4570,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "hooks_usekeyboardvisible_test_makevisualviewport",
-      "community": 44,
+      "community": 54,
       "norm_label": "makevisualviewport()"
     },
     {
@@ -4580,7 +4580,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "hooks_usekeyboardvisible_test_makefocusevent",
-      "community": 44,
+      "community": 54,
       "norm_label": "makefocusevent()"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "hooks_usekeyboardvisible_test_firefocusin",
-      "community": 44,
+      "community": 54,
       "norm_label": "firefocusin()"
     },
     {
@@ -4600,7 +4600,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "hooks_usekeyboardvisible_test_firefocusout",
-      "community": 44,
+      "community": 54,
       "norm_label": "firefocusout()"
     },
     {
@@ -4640,7 +4640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_uselibraryentry",
-      "community": 35,
+      "community": 64,
       "norm_label": "uselibraryentry.ts"
     },
     {
@@ -4650,7 +4650,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "hooks_uselibraryentry_uselibraryentry",
-      "community": 35,
+      "community": 64,
       "norm_label": "uselibraryentry()"
     },
     {
@@ -4760,7 +4760,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usepr_test",
-      "community": 8,
+      "community": 25,
       "norm_label": "usepr.test.ts"
     },
     {
@@ -4770,7 +4770,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "hooks_usepr_test_makesession",
-      "community": 8,
+      "community": 25,
       "norm_label": "makesession()"
     },
     {
@@ -4780,7 +4780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usepr",
-      "community": 8,
+      "community": 25,
       "norm_label": "usepr.ts"
     },
     {
@@ -4790,7 +4790,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "hooks_usepr_usepr",
-      "community": 8,
+      "community": 25,
       "norm_label": "usepr()"
     },
     {
@@ -4800,7 +4800,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "hooks_usepr_usestreak",
-      "community": 8,
+      "community": 25,
       "norm_label": "usestreak()"
     },
     {
@@ -4840,7 +4840,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "hooks_usesession_activesession",
-      "community": 67,
+      "community": 22,
       "norm_label": "activesession"
     },
     {
@@ -4870,7 +4870,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "hooks_usesession_useactivesession",
-      "community": 25,
+      "community": 0,
       "norm_label": "useactivesession()"
     },
     {
@@ -4880,7 +4880,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usesharedimport",
-      "community": 0,
+      "community": 44,
       "norm_label": "usesharedimport.ts"
     },
     {
@@ -4890,7 +4890,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "hooks_usesharedimport_importbridge",
-      "community": 0,
+      "community": 44,
       "norm_label": "importbridge"
     },
     {
@@ -4900,7 +4900,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "hooks_usesharedimport_getplugin",
-      "community": 0,
+      "community": 44,
       "norm_label": "getplugin()"
     },
     {
@@ -4910,7 +4910,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "hooks_usesharedimport_usesharedimport",
-      "community": 0,
+      "community": 44,
       "norm_label": "usesharedimport()"
     },
     {
@@ -4920,7 +4920,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usestorage_test",
-      "community": 0,
+      "community": 44,
       "norm_label": "usestorage.test.ts"
     },
     {
@@ -4930,7 +4930,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usestorage",
-      "community": 0,
+      "community": 44,
       "norm_label": "usestorage.ts"
     },
     {
@@ -4940,7 +4940,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "hooks_usestorage_usestorage",
-      "community": 0,
+      "community": 44,
       "norm_label": "usestorage()"
     },
     {
@@ -4950,7 +4950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usetheme_test",
-      "community": 0,
+      "community": 44,
       "norm_label": "usetheme.test.ts"
     },
     {
@@ -4970,7 +4970,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "hooks_usetheme_theme",
-      "community": 0,
+      "community": 44,
       "norm_label": "theme"
     },
     {
@@ -4990,7 +4990,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "hooks_usetheme_usetheme",
-      "community": 0,
+      "community": 44,
       "norm_label": "usetheme()"
     },
     {
@@ -5000,7 +5000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_useupdatecheck_test",
-      "community": 63,
+      "community": 6,
       "norm_label": "useupdatecheck.test.ts"
     },
     {
@@ -5010,7 +5010,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_useupdatecheck",
-      "community": 63,
+      "community": 6,
       "norm_label": "useupdatecheck.ts"
     },
     {
@@ -5030,7 +5030,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "hooks_useupdatecheck_checkresult",
-      "community": 1,
+      "community": 58,
       "norm_label": "checkresult"
     },
     {
@@ -5040,7 +5040,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "hooks_useupdatecheck_currentversion",
-      "community": 63,
+      "community": 6,
       "norm_label": "currentversion()"
     },
     {
@@ -5050,7 +5050,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "hooks_useupdatecheck_fetchlatest",
-      "community": 63,
+      "community": 6,
       "norm_label": "fetchlatest()"
     },
     {
@@ -5060,7 +5060,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "hooks_useupdatecheck_useupdatecheck",
-      "community": 63,
+      "community": 6,
       "norm_label": "useupdatecheck()"
     },
     {
@@ -5190,7 +5190,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_test",
-      "community": 25,
+      "community": 63,
       "norm_label": "useworkoutnotification.test.ts"
     },
     {
@@ -5200,7 +5200,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_test_bench",
-      "community": 25,
+      "community": 63,
       "norm_label": "bench"
     },
     {
@@ -5210,7 +5210,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_test_session",
-      "community": 25,
+      "community": 63,
       "norm_label": "session"
     },
     {
@@ -5220,7 +5220,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_test_installplugin",
-      "community": 25,
+      "community": 63,
       "norm_label": "installplugin()"
     },
     {
@@ -5230,7 +5230,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_test_props",
-      "community": 25,
+      "community": 63,
       "norm_label": "props"
     },
     {
@@ -5240,7 +5240,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_test_rendernotification",
-      "community": 25,
+      "community": 63,
       "norm_label": "rendernotification()"
     },
     {
@@ -5250,7 +5250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification",
-      "community": 25,
+      "community": 63,
       "norm_label": "useworkoutnotification.ts"
     },
     {
@@ -5260,7 +5260,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_workoutnotificationsession",
-      "community": 25,
+      "community": 63,
       "norm_label": "workoutnotificationsession"
     },
     {
@@ -5270,7 +5270,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_updateoptions",
-      "community": 25,
+      "community": 63,
       "norm_label": "updateoptions"
     },
     {
@@ -5280,7 +5280,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_workoutnotificationplugin",
-      "community": 25,
+      "community": 63,
       "norm_label": "workoutnotificationplugin"
     },
     {
@@ -5290,7 +5290,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_getplugin",
-      "community": 25,
+      "community": 63,
       "norm_label": "getplugin()"
     },
     {
@@ -5300,7 +5300,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_safely",
-      "community": 25,
+      "community": 63,
       "norm_label": "safely()"
     },
     {
@@ -5310,7 +5310,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_brandcolor",
-      "community": 25,
+      "community": 63,
       "norm_label": "brandcolor()"
     },
     {
@@ -5320,7 +5320,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "hooks_useworkoutnotification_useworkoutnotification",
-      "community": 25,
+      "community": 63,
       "norm_label": "useworkoutnotification()"
     },
     {
@@ -5410,7 +5410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_main",
-      "community": 0,
+      "community": 44,
       "norm_label": "main.tsx"
     },
     {
@@ -5420,7 +5420,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "exercise_card_exercise_card",
-      "community": 24,
+      "community": 8,
       "norm_label": "exercise-card.tsx"
     },
     {
@@ -5430,7 +5430,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "exercise_card_exercise_card_props",
-      "community": 24,
+      "community": 65,
       "norm_label": "props"
     },
     {
@@ -5440,7 +5440,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "exercise_card_exercise_card_exercisecard",
-      "community": 24,
+      "community": 8,
       "norm_label": "exercisecard()"
     },
     {
@@ -5470,7 +5470,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "music_card_music_card_musiccard",
-      "community": 24,
+      "community": 20,
       "norm_label": "musiccard()"
     },
     {
@@ -5560,7 +5560,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "dashboard_dashboard_view",
-      "community": 24,
+      "community": 8,
       "norm_label": "dashboard.view.tsx"
     },
     {
@@ -5570,7 +5570,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "dashboard_dashboard_view_props",
-      "community": 24,
+      "community": 8,
       "norm_label": "props"
     },
     {
@@ -5580,7 +5580,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "dashboard_dashboard_view_dashboardview",
-      "community": 24,
+      "community": 25,
       "norm_label": "dashboardview()"
     },
     {
@@ -5620,7 +5620,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "exercise_form_exercise_form_props",
-      "community": 24,
+      "community": 15,
       "norm_label": "props"
     },
     {
@@ -5660,7 +5660,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "exercise_library_exercise_library_test_renderlibrary",
-      "community": 0,
+      "community": 35,
       "norm_label": "renderlibrary()"
     },
     {
@@ -5960,7 +5960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "exercises_exercises_container",
-      "community": 25,
+      "community": 24,
       "norm_label": "exercises.container.tsx"
     },
     {
@@ -5970,7 +5970,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "exercises_exercises_container_subtab",
-      "community": 25,
+      "community": 24,
       "norm_label": "subtab"
     },
     {
@@ -6150,7 +6150,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "calendar_grid_calendar_grid",
-      "community": 37,
+      "community": 65,
       "norm_label": "calendar-grid.tsx"
     },
     {
@@ -6160,7 +6160,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "calendar_grid_calendar_grid_props",
-      "community": 37,
+      "community": 65,
       "norm_label": "props"
     },
     {
@@ -6170,7 +6170,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "calendar_grid_calendar_grid_calendargrid",
-      "community": 37,
+      "community": 65,
       "norm_label": "calendargrid()"
     },
     {
@@ -6180,7 +6180,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "duration_edit_modal_duration_edit_modal_test",
-      "community": 65,
+      "community": 12,
       "norm_label": "duration-edit-modal.test.tsx"
     },
     {
@@ -6190,7 +6190,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "duration_edit_modal_duration_edit_modal",
-      "community": 65,
+      "community": 12,
       "norm_label": "duration-edit-modal.tsx"
     },
     {
@@ -6200,7 +6200,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "duration_edit_modal_duration_edit_modal_props",
-      "community": 65,
+      "community": 12,
       "norm_label": "props"
     },
     {
@@ -6210,7 +6210,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "duration_edit_modal_duration_edit_modal_durationeditmodal",
-      "community": 65,
+      "community": 12,
       "norm_label": "durationeditmodal()"
     },
     {
@@ -6320,7 +6320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "history_history_view",
-      "community": 37,
+      "community": 65,
       "norm_label": "history.view.tsx"
     },
     {
@@ -6330,7 +6330,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "history_history_view_props",
-      "community": 37,
+      "community": 65,
       "norm_label": "props"
     },
     {
@@ -6340,7 +6340,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "history_history_view_historyview",
-      "community": 37,
+      "community": 65,
       "norm_label": "historyview()"
     },
     {
@@ -6350,7 +6350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "activity_entry_form_activity_entry_form",
-      "community": 64,
+      "community": 3,
       "norm_label": "activity-entry-form.tsx"
     },
     {
@@ -6360,7 +6360,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "activity_entry_form_activity_entry_form_quick_names",
-      "community": 64,
+      "community": 3,
       "norm_label": "quick_names"
     },
     {
@@ -6780,7 +6780,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "nutrition_nutrition_view_nutritionview",
-      "community": 3,
+      "community": 25,
       "norm_label": "nutritionview()"
     },
     {
@@ -6790,28 +6790,48 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "exercise_entry_exercise_entry_test",
-      "community": 67,
+      "community": 22,
       "norm_label": "exercise-entry.test.tsx"
     },
     {
       "label": "exercise",
       "file_type": "code",
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "exercise_entry_exercise_entry_test_exercise",
-      "community": 67,
+      "community": 22,
       "norm_label": "exercise"
     },
     {
       "label": "entry",
       "file_type": "code",
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "exercise_entry_exercise_entry_test_entry",
-      "community": 67,
+      "community": 22,
       "norm_label": "entry"
+    },
+    {
+      "label": "EditableEntry()",
+      "file_type": "code",
+      "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
+      "source_location": "L344",
+      "_origin": "ast",
+      "id": "exercise_entry_exercise_entry_test_editableentry",
+      "community": 22,
+      "norm_label": "editableentry()"
+    },
+    {
+      "label": "fieldValues()",
+      "file_type": "code",
+      "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
+      "source_location": "L357",
+      "_origin": "ast",
+      "id": "exercise_entry_exercise_entry_test_fieldvalues",
+      "community": 22,
+      "norm_label": "fieldvalues()"
     },
     {
       "label": "exercise-entry.tsx",
@@ -6820,7 +6840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "exercise_entry_exercise_entry",
-      "community": 67,
+      "community": 22,
       "norm_label": "exercise-entry.tsx"
     },
     {
@@ -6830,7 +6850,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "exercise_entry_exercise_entry_props",
-      "community": 67,
+      "community": 22,
       "norm_label": "props"
     },
     {
@@ -6840,7 +6860,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "exercise_entry_exercise_entry_exerciseentrycomponent",
-      "community": 67,
+      "community": 22,
       "norm_label": "exerciseentrycomponent()"
     },
     {
@@ -6880,7 +6900,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "exercise_picker_exercise_picker_exercisepicker",
-      "community": 22,
+      "community": 64,
       "norm_label": "exercisepicker()"
     },
     {
@@ -7000,7 +7020,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "session_timer_session_timer",
-      "community": 22,
+      "community": 16,
       "norm_label": "session-timer.tsx"
     },
     {
@@ -7010,7 +7030,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "session_timer_session_timer_props",
-      "community": 22,
+      "community": 16,
       "norm_label": "props"
     },
     {
@@ -7020,7 +7040,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "session_timer_session_timer_sessiontimer",
-      "community": 22,
+      "community": 16,
       "norm_label": "sessiontimer()"
     },
     {
@@ -7037,11 +7057,21 @@
       "label": "baseSet",
       "file_type": "code",
       "source_file": "src/pages/train/components/set-row/set-row.test.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "set_row_set_row_test_baseset",
       "community": 32,
       "norm_label": "baseset"
+    },
+    {
+      "label": "EditableRow()",
+      "file_type": "code",
+      "source_file": "src/pages/train/components/set-row/set-row.test.tsx",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "set_row_set_row_test_editablerow",
+      "community": 32,
+      "norm_label": "editablerow()"
     },
     {
       "label": "set-row.tsx",
@@ -7104,10 +7134,20 @@
       "norm_label": "spot_options"
     },
     {
-      "label": "Props",
+      "label": "formatNumber()",
       "file_type": "code",
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
       "source_location": "L19",
+      "_origin": "ast",
+      "id": "set_row_set_row_formatnumber",
+      "community": 32,
+      "norm_label": "formatnumber()"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/pages/train/components/set-row/set-row.tsx",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "set_row_set_row_props",
       "community": 32,
@@ -7117,7 +7157,7 @@
       "label": "getRepTip()",
       "file_type": "code",
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
-      "source_location": "L28",
+      "source_location": "L30",
       "_origin": "ast",
       "id": "set_row_set_row_getreptip",
       "community": 1,
@@ -7127,7 +7167,7 @@
       "label": "SetRow()",
       "file_type": "code",
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
-      "source_location": "L42",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "set_row_set_row_setrow",
       "community": 32,
@@ -7140,7 +7180,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "workout_summary_modal_workout_summary_modal_test",
-      "community": 16,
+      "community": 65,
       "norm_label": "workout-summary-modal.test.tsx"
     },
     {
@@ -7150,7 +7190,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "workout_summary_modal_workout_summary_modal_test_exercise",
-      "community": 16,
+      "community": 65,
       "norm_label": "exercise()"
     },
     {
@@ -7160,7 +7200,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "workout_summary_modal_workout_summary_modal_test_session",
-      "community": 16,
+      "community": 65,
       "norm_label": "session"
     },
     {
@@ -7260,7 +7300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "train_train_container",
-      "community": 25,
+      "community": 31,
       "norm_label": "train.container.tsx"
     },
     {
@@ -7270,7 +7310,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "train_train_container_blank_set",
-      "community": 25,
+      "community": 31,
       "norm_label": "blank_set"
     },
     {
@@ -7280,7 +7320,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "train_train_container_warmup_set",
-      "community": 25,
+      "community": 31,
       "norm_label": "warmup_set"
     },
     {
@@ -7310,7 +7350,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "train_train_view_activesession",
-      "community": 67,
+      "community": 22,
       "norm_label": "activesession"
     },
     {
@@ -7340,7 +7380,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "train_train_view_trainview",
-      "community": 25,
+      "community": 31,
       "norm_label": "trainview()"
     },
     {
@@ -7560,7 +7600,7 @@
       "source_location": "L202",
       "_origin": "ast",
       "id": "types_index_sessionexerciseentry",
-      "community": 67,
+      "community": 22,
       "norm_label": "sessionexerciseentry"
     },
     {
@@ -7570,7 +7610,7 @@
       "source_location": "L209",
       "_origin": "ast",
       "id": "types_index_session",
-      "community": 37,
+      "community": 65,
       "norm_label": "session"
     },
     {
@@ -7770,7 +7810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_app_update_test",
-      "community": 63,
+      "community": 6,
       "norm_label": "app-update.test.ts"
     },
     {
@@ -7780,7 +7820,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "utils_app_update_test_hex",
-      "community": 63,
+      "community": 6,
       "norm_label": "hex"
     },
     {
@@ -7790,7 +7830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_app_update",
-      "community": 63,
+      "community": 6,
       "norm_label": "app-update.ts"
     },
     {
@@ -7800,7 +7840,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "utils_app_update_isallowedapkurl",
-      "community": 63,
+      "community": 6,
       "norm_label": "isallowedapkurl()"
     },
     {
@@ -7810,7 +7850,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "utils_app_update_parsesha256digest",
-      "community": 63,
+      "community": 6,
       "norm_label": "parsesha256digest()"
     },
     {
@@ -7820,7 +7860,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_backup_test",
-      "community": 0,
+      "community": 72,
       "norm_label": "backup.test.ts"
     },
     {
@@ -7830,7 +7870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_backup",
-      "community": 0,
+      "community": 72,
       "norm_label": "backup.ts"
     },
     {
@@ -7840,7 +7880,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "utils_backup_backupsync",
-      "community": 0,
+      "community": 72,
       "norm_label": "backupsync"
     },
     {
@@ -7850,7 +7890,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "utils_backup_readarray",
-      "community": 0,
+      "community": 72,
       "norm_label": "readarray()"
     },
     {
@@ -7860,7 +7900,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "utils_backup_mergebackup",
-      "community": 0,
+      "community": 72,
       "norm_label": "mergebackup()"
     },
     {
@@ -7940,7 +7980,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "utils_fileexport_exportjsonfile",
-      "community": 68,
+      "community": 58,
       "norm_label": "exportjsonfile()"
     },
     {
@@ -8090,7 +8130,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "utils_format_formatrelativedate",
-      "community": 24,
+      "community": 16,
       "norm_label": "formatrelativedate()"
     },
     {
@@ -8140,7 +8180,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "utils_format_formatsetssummary",
-      "community": 67,
+      "community": 22,
       "norm_label": "formatsetssummary()"
     },
     {
@@ -8320,7 +8360,7 @@
       "source_location": "L203",
       "_origin": "ast",
       "id": "utils_nutrition_meal_labels",
-      "community": 12,
+      "community": 3,
       "norm_label": "meal_labels"
     },
     {
@@ -8530,7 +8570,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "utils_pr_formatpr",
-      "community": 24,
+      "community": 8,
       "norm_label": "formatpr()"
     },
     {
@@ -8540,7 +8580,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "utils_pr_getlastsession",
-      "community": 67,
+      "community": 8,
       "norm_label": "getlastsession()"
     },
     {
@@ -8590,7 +8630,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "utils_progression_reprangemap",
-      "community": 1,
+      "community": 58,
       "norm_label": "reprangemap"
     },
     {
@@ -8680,7 +8720,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_relinkimages_test",
-      "community": 58,
+      "community": 33,
       "norm_label": "relinkimages.test.ts"
     },
     {
@@ -8690,7 +8730,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "utils_relinkimages_test_lib",
-      "community": 58,
+      "community": 33,
       "norm_label": "lib()"
     },
     {
@@ -8700,7 +8740,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "utils_relinkimages_test_ex",
-      "community": 58,
+      "community": 33,
       "norm_label": "ex()"
     },
     {
@@ -8710,7 +8750,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "utils_relinkimages_test_library",
-      "community": 58,
+      "community": 33,
       "norm_label": "library"
     },
     {
@@ -8720,7 +8760,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_relinkimages",
-      "community": 58,
+      "community": 33,
       "norm_label": "relinkimages.ts"
     },
     {
@@ -8730,7 +8770,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "utils_relinkimages_relinkresult",
-      "community": 58,
+      "community": 33,
       "norm_label": "relinkresult"
     },
     {
@@ -8740,7 +8780,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "utils_relinkimages_resolvelibraryid",
-      "community": 58,
+      "community": 33,
       "norm_label": "resolvelibraryid()"
     },
     {
@@ -8750,7 +8790,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "utils_relinkimages_relinklibraryids",
-      "community": 58,
+      "community": 33,
       "norm_label": "relinklibraryids()"
     },
     {
@@ -8850,7 +8890,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_supporter_test",
-      "community": 0,
+      "community": 67,
       "norm_label": "supporter.test.ts"
     },
     {
@@ -8860,7 +8900,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "utils_supporter_test_mockfetch",
-      "community": 0,
+      "community": 67,
       "norm_label": "mockfetch"
     },
     {
@@ -8870,7 +8910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_supporter",
-      "community": 0,
+      "community": 67,
       "norm_label": "supporter.ts"
     },
     {
@@ -8880,7 +8920,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "utils_supporter_sha256",
-      "community": 0,
+      "community": 67,
       "norm_label": "sha256()"
     },
     {
@@ -8890,7 +8930,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "utils_supporter_fetchcodehashes",
-      "community": 0,
+      "community": 67,
       "norm_label": "fetchcodehashes()"
     },
     {
@@ -8900,7 +8940,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "utils_supporter_verifycode",
-      "community": 0,
+      "community": 67,
       "norm_label": "verifycode()"
     },
     {
@@ -8910,7 +8950,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "utils_supporter_getsavedhash",
-      "community": 0,
+      "community": 67,
       "norm_label": "getsavedhash()"
     },
     {
@@ -8920,7 +8960,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "utils_supporter_activatecode",
-      "community": 0,
+      "community": 67,
       "norm_label": "activatecode()"
     },
     {
@@ -8930,7 +8970,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "utils_supporter_deactivatesupporter",
-      "community": 0,
+      "community": 67,
       "norm_label": "deactivatesupporter()"
     },
     {
@@ -8940,7 +8980,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "utils_supporter_isactivated",
-      "community": 0,
+      "community": 67,
       "norm_label": "isactivated()"
     },
     {
@@ -8950,7 +8990,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "utils_supporter_prefetchhashes",
-      "community": 0,
+      "community": 67,
       "norm_label": "prefetchhashes()"
     },
     {
@@ -8960,7 +9000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_version_test",
-      "community": 63,
+      "community": 6,
       "norm_label": "version.test.ts"
     },
     {
@@ -8970,7 +9010,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_version",
-      "community": 63,
+      "community": 6,
       "norm_label": "version.ts"
     },
     {
@@ -8980,7 +9020,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "utils_version_isnewer",
-      "community": 63,
+      "community": 6,
       "norm_label": "isnewer()"
     },
     {
@@ -9070,7 +9110,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "utils_workoutnotification_workoutnotificationcontent",
-      "community": 25,
+      "community": 63,
       "norm_label": "workoutnotificationcontent"
     },
     {
@@ -10088,7 +10128,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L194",
-      "community": 1,
+      "community": 58,
       "norm_label": "handlecheckupdate()",
       "id": "settings_modal_handlecheckupdate"
     },
@@ -10097,7 +10137,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L200",
-      "community": 68,
+      "community": 58,
       "norm_label": "handleexport()",
       "id": "settings_modal_handleexport"
     },
@@ -10106,7 +10146,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L216",
-      "community": 1,
+      "community": 58,
       "norm_label": "handlefileselect()",
       "id": "settings_modal_handlefileselect"
     },
@@ -10115,7 +10155,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L236",
-      "community": 1,
+      "community": 58,
       "norm_label": "handleimport()",
       "id": "settings_modal_handleimport"
     },
@@ -10124,7 +10164,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L243",
-      "community": 68,
+      "community": 58,
       "norm_label": "handleexportexercises()",
       "id": "settings_modal_handleexportexercises"
     },
@@ -10133,7 +10173,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L248",
-      "community": 1,
+      "community": 58,
       "norm_label": "handleexfileselect()",
       "id": "settings_modal_handleexfileselect"
     },
@@ -10142,7 +10182,7 @@
       "file_type": "code",
       "source_file": "src/components/settings-modal/settings-modal.tsx",
       "source_location": "L271",
-      "community": 1,
+      "community": 58,
       "norm_label": "handleimportexercisesconfirm()",
       "id": "settings_modal_handleimportexercisesconfirm"
     },
@@ -10385,7 +10425,7 @@
       "file_type": "code",
       "source_file": "src/pages/exercises/components/wiki/wiki.tsx",
       "source_location": "L62",
-      "community": 58,
+      "community": 33,
       "norm_label": "handleimportplan()",
       "id": "wiki_handleimportplan"
     },
@@ -10403,7 +10443,7 @@
       "file_type": "code",
       "source_file": "src/pages/exercises/components/wiki/wiki.tsx",
       "source_location": "L220",
-      "community": 68,
+      "community": 58,
       "norm_label": "handleexportsavedplan()",
       "id": "wiki_handleexportsavedplan"
     },
@@ -10601,7 +10641,7 @@
       "file_type": "code",
       "source_file": "src/pages/history/components/calendar-grid/calendar-grid.tsx",
       "source_location": "L34",
-      "community": 37,
+      "community": 65,
       "norm_label": "prevmonth()",
       "id": "calendar_grid_prevmonth"
     },
@@ -10610,7 +10650,7 @@
       "file_type": "code",
       "source_file": "src/pages/history/components/calendar-grid/calendar-grid.tsx",
       "source_location": "L35",
-      "community": 37,
+      "community": 65,
       "norm_label": "nextmonth()",
       "id": "calendar_grid_nextmonth"
     },
@@ -10977,9 +11017,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "plugin",
-      "confidence_score": 1.0
+      "target": "plugin"
     },
     {
       "relation": "inherits",
@@ -10987,9 +11027,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "plugin",
-      "confidence_score": 1.0
+      "target": "plugin"
     },
     {
       "relation": "references",
@@ -12806,9 +12846,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context"
     },
     {
       "relation": "imports",
@@ -12817,9 +12857,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_intent",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_intent"
     },
     {
       "relation": "imports",
@@ -12828,9 +12868,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_pendingintent",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_pendingintent"
     },
     {
       "relation": "imports",
@@ -12839,9 +12879,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver",
-      "target": "broadcastreceiver",
-      "confidence_score": 1.0
+      "target": "broadcastreceiver"
     },
     {
       "relation": "contains",
@@ -12849,9 +12889,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver",
-      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver"
     },
     {
       "relation": "inherits",
@@ -12859,9 +12899,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver",
-      "target": "broadcastreceiver",
-      "confidence_score": 1.0
+      "target": "broadcastreceiver"
     },
     {
       "relation": "method",
@@ -12869,9 +12909,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver",
-      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_intentfor",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_intentfor"
     },
     {
       "relation": "method",
@@ -12879,9 +12919,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver",
-      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_isdismissed",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_isdismissed"
     },
     {
       "relation": "method",
@@ -12889,9 +12929,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver",
-      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_onreceive",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_onreceive"
     },
     {
       "relation": "references",
@@ -12900,9 +12940,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_onreceive",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context"
     },
     {
       "relation": "references",
@@ -12911,9 +12951,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_onreceive",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_intent",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_intent"
     },
     {
       "relation": "references",
@@ -12922,9 +12962,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_onreceive",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_override",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_override"
     },
     {
       "relation": "references",
@@ -12933,9 +12973,9 @@
       "source_location": "L35",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_intentfor",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context"
     },
     {
       "relation": "references",
@@ -12944,9 +12984,9 @@
       "source_location": "L30",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_isdismissed",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_context"
     },
     {
       "relation": "references",
@@ -12955,9 +12995,9 @@
       "source_location": "L30",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_isdismissed",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_string",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_string"
     },
     {
       "relation": "calls",
@@ -12977,9 +13017,9 @@
       "source_location": "L35",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_intentfor",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_string",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_string"
     },
     {
       "relation": "references",
@@ -12988,9 +13028,9 @@
       "source_location": "L35",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationdismissreceiver_workoutnotificationdismissreceiver_intentfor",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_pendingintent",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationdismissreceiver_java_pendingintent"
     },
     {
       "relation": "calls",
@@ -13010,9 +13050,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_context"
     },
     {
       "relation": "imports",
@@ -13021,9 +13061,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pendingintent",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pendingintent"
     },
     {
       "relation": "imports",
@@ -13032,9 +13072,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "imports",
@@ -13043,9 +13083,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod"
     },
     {
       "relation": "contains",
@@ -13053,9 +13093,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin"
     },
     {
       "relation": "imports",
@@ -13064,9 +13104,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "permissioncallback",
-      "confidence_score": 1.0
+      "target": "permissioncallback"
     },
     {
       "relation": "imports",
@@ -13075,9 +13115,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin",
-      "target": "suppresslint",
-      "confidence_score": 1.0
+      "target": "suppresslint"
     },
     {
       "relation": "method",
@@ -13085,9 +13125,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_clear",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_clear"
     },
     {
       "relation": "method",
@@ -13095,9 +13135,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L128",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_ensurechannel",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_ensurechannel"
     },
     {
       "relation": "method",
@@ -13105,9 +13145,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L144",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_openappintent",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_openappintent"
     },
     {
       "relation": "method",
@@ -13115,9 +13155,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_permissionresult",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_permissionresult"
     },
     {
       "relation": "method",
@@ -13125,9 +13165,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_requestpermission",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_requestpermission"
     },
     {
       "relation": "method",
@@ -13135,9 +13175,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L116",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted"
     },
     {
       "relation": "method",
@@ -13145,9 +13185,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L122",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolveshown",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolveshown"
     },
     {
       "relation": "method",
@@ -13155,9 +13195,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_update"
     },
     {
       "relation": "references",
@@ -13166,9 +13206,9 @@
       "source_location": "L46",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "references",
@@ -13177,9 +13217,9 @@
       "source_location": "L46",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod"
     },
     {
       "relation": "calls",
@@ -13188,9 +13228,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_ensurechannel",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_ensurechannel"
     },
     {
       "relation": "calls",
@@ -13199,9 +13239,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_openappintent",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_openappintent"
     },
     {
       "relation": "calls",
@@ -13210,9 +13250,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolveshown",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolveshown"
     },
     {
       "relation": "references",
@@ -13221,9 +13261,9 @@
       "source_location": "L46",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_update",
-      "target": "suppresslint",
-      "confidence_score": 1.0
+      "target": "suppresslint"
     },
     {
       "relation": "references",
@@ -13232,9 +13272,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_clear",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "references",
@@ -13243,9 +13283,9 @@
       "source_location": "L111",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_permissionresult",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "references",
@@ -13254,9 +13294,9 @@
       "source_location": "L101",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_requestpermission",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "references",
@@ -13265,9 +13305,9 @@
       "source_location": "L116",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "references",
@@ -13276,9 +13316,9 @@
       "source_location": "L122",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolveshown",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_plugincall"
     },
     {
       "relation": "references",
@@ -13287,9 +13327,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_clear",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod"
     },
     {
       "relation": "references",
@@ -13298,9 +13338,9 @@
       "source_location": "L101",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_requestpermission",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pluginmethod"
     },
     {
       "relation": "calls",
@@ -13309,9 +13349,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L105",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_requestpermission",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted"
     },
     {
       "relation": "calls",
@@ -13320,9 +13360,9 @@
       "source_file": "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_permissionresult",
-      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted",
-      "confidence_score": 1.0
+      "target": "jgym_workoutnotificationplugin_workoutnotificationplugin_resolvegranted"
     },
     {
       "relation": "references",
@@ -13331,9 +13371,9 @@
       "source_location": "L111",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_permissionresult",
-      "target": "permissioncallback",
-      "confidence_score": 1.0
+      "target": "permissioncallback"
     },
     {
       "relation": "references",
@@ -13342,9 +13382,9 @@
       "source_location": "L128",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_ensurechannel",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_context"
     },
     {
       "relation": "references",
@@ -13353,9 +13393,9 @@
       "source_location": "L144",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_openappintent",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_context",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_context"
     },
     {
       "relation": "references",
@@ -13364,9 +13404,9 @@
       "source_location": "L144",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "jgym_workoutnotificationplugin_workoutnotificationplugin_openappintent",
-      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pendingintent",
-      "confidence_score": 1.0
+      "target": "android_app_src_main_java_com_rltnewside_jgym_workoutnotificationplugin_java_pendingintent"
     },
     {
       "relation": "imports",
@@ -14820,9 +14860,9 @@
       "source_file": "scripts/build-exercise-db.mjs",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scripts_build_exercise_db_main",
-      "target": "scripts_build_exercise_db_readjson",
-      "confidence_score": 1.0
+      "target": "scripts_build_exercise_db_readjson"
     },
     {
       "relation": "calls",
@@ -14831,9 +14871,9 @@
       "source_file": "scripts/build-exercise-db.mjs",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scripts_build_exercise_db_main",
-      "target": "scripts_build_exercise_db_readaliasmap",
-      "confidence_score": 1.0
+      "target": "scripts_build_exercise_db_readaliasmap"
     },
     {
       "relation": "calls",
@@ -16766,9 +16806,9 @@
       "source_file": "src/components/exercise-detail/exercise-detail.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_detail_exercise_detail",
-      "target": "unilateral_toggle_unilateral_toggle",
-      "confidence_score": 1.0
+      "target": "unilateral_toggle_unilateral_toggle"
     },
     {
       "relation": "imports",
@@ -16777,9 +16817,9 @@
       "source_file": "src/components/exercise-detail/exercise-detail.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_detail_exercise_detail",
-      "target": "unilateral_toggle_unilateral_toggle_unilateraltoggle",
-      "confidence_score": 1.0
+      "target": "unilateral_toggle_unilateral_toggle_unilateraltoggle"
     },
     {
       "relation": "imports_from",
@@ -18926,9 +18966,9 @@
       "source_file": "src/pages/exercises/components/exercise-form/exercise-form.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_form_exercise_form",
-      "target": "unilateral_toggle_unilateral_toggle",
-      "confidence_score": 1.0
+      "target": "unilateral_toggle_unilateral_toggle"
     },
     {
       "relation": "contains",
@@ -18936,9 +18976,9 @@
       "source_file": "src/components/unilateral-toggle/unilateral-toggle.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unilateral_toggle_unilateral_toggle",
-      "target": "unilateral_toggle_unilateral_toggle_props",
-      "confidence_score": 1.0
+      "target": "unilateral_toggle_unilateral_toggle_props"
     },
     {
       "relation": "contains",
@@ -18946,9 +18986,9 @@
       "source_file": "src/components/unilateral-toggle/unilateral-toggle.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unilateral_toggle_unilateral_toggle",
-      "target": "unilateral_toggle_unilateral_toggle_unilateraltoggle",
-      "confidence_score": 1.0
+      "target": "unilateral_toggle_unilateral_toggle_unilateraltoggle"
     },
     {
       "relation": "imports",
@@ -18957,9 +18997,9 @@
       "source_file": "src/pages/exercises/components/exercise-form/exercise-form.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_form_exercise_form",
-      "target": "unilateral_toggle_unilateral_toggle_unilateraltoggle",
-      "confidence_score": 1.0
+      "target": "unilateral_toggle_unilateral_toggle_unilateraltoggle"
     },
     {
       "relation": "imports_from",
@@ -23337,9 +23377,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification"
     },
     {
       "relation": "contains",
@@ -23347,9 +23387,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_test_bench",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_test_bench"
     },
     {
       "relation": "contains",
@@ -23357,9 +23397,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_test_installplugin",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_test_installplugin"
     },
     {
       "relation": "contains",
@@ -23367,9 +23407,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_test_props",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_test_props"
     },
     {
       "relation": "contains",
@@ -23377,9 +23417,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_test_rendernotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_test_rendernotification"
     },
     {
       "relation": "contains",
@@ -23387,9 +23427,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_test_session",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_test_session"
     },
     {
       "relation": "imports",
@@ -23398,9 +23438,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_useworkoutnotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_useworkoutnotification"
     },
     {
       "relation": "imports",
@@ -23409,9 +23449,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "hooks_useworkoutnotification_workoutnotificationsession",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_workoutnotificationsession"
     },
     {
       "relation": "imports_from",
@@ -23420,9 +23460,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports",
@@ -23431,9 +23471,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test",
-      "target": "types_index_exercise",
-      "confidence_score": 1.0
+      "target": "types_index_exercise"
     },
     {
       "relation": "calls",
@@ -23442,9 +23482,9 @@
       "source_file": "src/hooks/useWorkoutNotification.test.ts",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_test_rendernotification",
-      "target": "hooks_useworkoutnotification_useworkoutnotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_useworkoutnotification"
     },
     {
       "relation": "contains",
@@ -23452,9 +23492,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L39",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_brandcolor",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_brandcolor"
     },
     {
       "relation": "contains",
@@ -23462,9 +23502,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_getplugin",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_getplugin"
     },
     {
       "relation": "contains",
@@ -23472,9 +23512,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_safely",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_safely"
     },
     {
       "relation": "contains",
@@ -23482,9 +23522,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_updateoptions",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_updateoptions"
     },
     {
       "relation": "contains",
@@ -23492,9 +23532,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_useworkoutnotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_useworkoutnotification"
     },
     {
       "relation": "contains",
@@ -23502,9 +23542,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_workoutnotificationplugin",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_workoutnotificationplugin"
     },
     {
       "relation": "contains",
@@ -23512,9 +23552,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "hooks_useworkoutnotification_workoutnotificationsession",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_workoutnotificationsession"
     },
     {
       "relation": "imports_from",
@@ -23523,9 +23563,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports",
@@ -23534,9 +23574,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "types_index_exercise",
-      "confidence_score": 1.0
+      "target": "types_index_exercise"
     },
     {
       "relation": "imports",
@@ -23545,9 +23585,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "types_index_session",
-      "confidence_score": 1.0
+      "target": "types_index_session"
     },
     {
       "relation": "imports",
@@ -23556,9 +23596,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "types_index_sessionexerciseentry",
-      "confidence_score": 1.0
+      "target": "types_index_sessionexerciseentry"
     },
     {
       "relation": "imports_from",
@@ -23567,9 +23607,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "utils_workoutnotification",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification"
     },
     {
       "relation": "imports",
@@ -23578,9 +23618,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "utils_workoutnotification_buildworkoutnotification",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_buildworkoutnotification"
     },
     {
       "relation": "imports",
@@ -23589,9 +23629,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification",
-      "target": "utils_workoutnotification_workoutnotificationcontent",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_workoutnotificationcontent"
     },
     {
       "relation": "imports_from",
@@ -23600,9 +23640,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "hooks_useworkoutnotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification"
     },
     {
       "relation": "references",
@@ -23611,9 +23651,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_workoutnotificationsession",
-      "target": "types_index_sessionexerciseentry",
-      "confidence_score": 1.0
+      "target": "types_index_sessionexerciseentry"
     },
     {
       "relation": "inherits",
@@ -23622,9 +23662,9 @@
       "source_file": "src/hooks/useWorkoutNotification.ts",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useworkoutnotification_updateoptions",
-      "target": "utils_workoutnotification_workoutnotificationcontent",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_workoutnotificationcontent"
     },
     {
       "relation": "imports",
@@ -23633,9 +23673,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "hooks_useworkoutnotification_useworkoutnotification",
-      "confidence_score": 1.0
+      "target": "hooks_useworkoutnotification_useworkoutnotification"
     },
     {
       "relation": "calls",
@@ -26551,9 +26591,9 @@
       "source_file": "src/pages/history/components/session-card/session-card.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "session_card_session_card",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "imports",
@@ -26595,9 +26635,9 @@
       "source_file": "src/pages/history/components/session-card/session-card.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "session_card_session_card",
-      "target": "utils_sets",
-      "confidence_score": 1.0
+      "target": "utils_sets"
     },
     {
       "relation": "imports",
@@ -26606,9 +26646,9 @@
       "source_file": "src/pages/history/components/session-card/session-card.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "session_card_session_card",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "references",
@@ -28566,6 +28606,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
+      "source_location": "L344",
+      "weight": 1.0,
+      "source": "exercise_entry_exercise_entry_test",
+      "target": "exercise_entry_exercise_entry_test_editableentry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
       "source_location": "L17",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -28581,6 +28631,16 @@
       "confidence_score": 1.0,
       "source": "exercise_entry_exercise_entry_test",
       "target": "exercise_entry_exercise_entry_test_exercise"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
+      "source_location": "L357",
+      "weight": 1.0,
+      "source": "exercise_entry_exercise_entry_test",
+      "target": "exercise_entry_exercise_entry_test_fieldvalues",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -28611,9 +28671,9 @@
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.test.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_entry_exercise_entry_test",
-      "target": "types_index_session",
-      "confidence_score": 1.0
+      "target": "types_index_session"
     },
     {
       "relation": "imports",
@@ -28741,9 +28801,9 @@
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_entry_exercise_entry",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "imports",
@@ -28829,9 +28889,9 @@
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_entry_exercise_entry",
-      "target": "utils_sets",
-      "confidence_score": 1.0
+      "target": "utils_sets"
     },
     {
       "relation": "imports",
@@ -28840,9 +28900,9 @@
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_entry_exercise_entry",
-      "target": "utils_sets_addset",
-      "confidence_score": 1.0
+      "target": "utils_sets_addset"
     },
     {
       "relation": "imports",
@@ -28851,9 +28911,9 @@
       "source_file": "src/pages/train/components/exercise-entry/exercise-entry.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exercise_entry_exercise_entry",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "imports_from",
@@ -29349,6 +29409,16 @@
       "target": "set_row_set_row_test_baseset"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/train/components/set-row/set-row.test.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "set_row_set_row_test",
+      "target": "set_row_set_row_test_editablerow",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -29424,6 +29494,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "set_row_set_row",
+      "target": "set_row_set_row_formatnumber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/train/components/set-row/set-row.tsx",
       "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -29486,9 +29566,9 @@
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "set_row_set_row",
-      "target": "set_row_set_row_side_label",
-      "confidence_score": 1.0
+      "target": "set_row_set_row_side_label"
     },
     {
       "relation": "contains",
@@ -29496,9 +29576,9 @@
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "set_row_set_row",
-      "target": "set_row_set_row_spot_options",
-      "confidence_score": 1.0
+      "target": "set_row_set_row_spot_options"
     },
     {
       "relation": "imports_from",
@@ -29567,6 +29647,17 @@
       "target": "utils_progression_getreprange"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/train/components/set-row/set-row.tsx",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "set_row_set_row_setrow",
+      "target": "set_row_set_row_formatnumber",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "context": "field",
       "confidence": "EXTRACTED",
@@ -29584,9 +29675,9 @@
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "set_row_set_row_getreptip",
-      "target": "utils_progression_getprogressiontip",
-      "confidence_score": 1.0
+      "target": "utils_progression_getprogressiontip"
     },
     {
       "relation": "calls",
@@ -29595,9 +29686,9 @@
       "source_file": "src/pages/train/components/set-row/set-row.tsx",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "set_row_set_row_getreptip",
-      "target": "utils_progression_getreprange",
-      "confidence_score": 1.0
+      "target": "utils_progression_getreprange"
     },
     {
       "relation": "calls",
@@ -29617,9 +29708,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports",
@@ -29628,9 +29719,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "types_index_exercise",
-      "confidence_score": 1.0
+      "target": "types_index_exercise"
     },
     {
       "relation": "imports",
@@ -29639,9 +29730,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "types_index_session",
-      "confidence_score": 1.0
+      "target": "types_index_session"
     },
     {
       "relation": "imports_from",
@@ -29650,9 +29741,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "workout_summary_modal_workout_summary_modal",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal"
     },
     {
       "relation": "contains",
@@ -29660,9 +29751,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "workout_summary_modal_workout_summary_modal_test_exercise",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal_test_exercise"
     },
     {
       "relation": "contains",
@@ -29670,9 +29761,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "workout_summary_modal_workout_summary_modal_test_session",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal_test_session"
     },
     {
       "relation": "imports",
@@ -29681,9 +29772,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_test",
-      "target": "workout_summary_modal_workout_summary_modal_workoutsummarymodal",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal_workoutsummarymodal"
     },
     {
       "relation": "imports_from",
@@ -29758,9 +29849,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal",
-      "target": "types_index_setentry",
-      "confidence_score": 1.0
+      "target": "types_index_setentry"
     },
     {
       "relation": "imports_from",
@@ -29813,9 +29904,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "imports",
@@ -29890,9 +29981,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal",
-      "target": "utils_sets",
-      "confidence_score": 1.0
+      "target": "utils_sets"
     },
     {
       "relation": "imports",
@@ -29901,9 +29992,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "contains",
@@ -29921,9 +30012,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal",
-      "target": "workout_summary_modal_workout_summary_modal_formatsetlist",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal_formatsetlist"
     },
     {
       "relation": "contains",
@@ -30005,9 +30096,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_drawsummarycard",
-      "target": "workout_summary_modal_workout_summary_modal_totalvolume",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal_totalvolume"
     },
     {
       "relation": "calls",
@@ -30026,9 +30117,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_formatsetlist",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "calls",
@@ -30037,9 +30128,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_formatsetlist",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "calls",
@@ -30048,9 +30139,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_drawsummarycard",
-      "target": "workout_summary_modal_workout_summary_modal_getaccentcolor",
-      "confidence_score": 1.0
+      "target": "workout_summary_modal_workout_summary_modal_getaccentcolor"
     },
     {
       "relation": "calls",
@@ -30079,9 +30170,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_drawsummarycard",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "calls",
@@ -30090,9 +30181,9 @@
       "source_file": "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "workout_summary_modal_workout_summary_modal_drawsummarycard",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "imports",
@@ -30263,9 +30354,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "train_train_container_blank_set",
-      "confidence_score": 1.0
+      "target": "train_train_container_blank_set"
     },
     {
       "relation": "contains",
@@ -30283,9 +30374,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "train_train_container_warmup_set",
-      "confidence_score": 1.0
+      "target": "train_train_container_warmup_set"
     },
     {
       "relation": "imports_from",
@@ -30404,9 +30495,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "utils_sets",
-      "confidence_score": 1.0
+      "target": "utils_sets"
     },
     {
       "relation": "imports",
@@ -30415,9 +30506,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "utils_sets_expandforsides",
-      "confidence_score": 1.0
+      "target": "utils_sets_expandforsides"
     },
     {
       "relation": "imports",
@@ -30426,9 +30517,9 @@
       "source_file": "src/pages/train/train.container.tsx",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "train_train_container",
-      "target": "utils_sets_matchsides",
-      "confidence_score": 1.0
+      "target": "utils_sets_matchsides"
     },
     {
       "relation": "imports",
@@ -30734,26 +30825,6 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/types/index.ts",
-      "source_location": "L155",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "types_index",
-      "target": "types_index_expandmuscle"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/types/index.ts",
-      "source_location": "L161",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "types_index",
-      "target": "types_index_migrateexercise"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/types/index.ts",
       "source_location": "L355",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -30779,6 +30850,16 @@
       "confidence_score": 1.0,
       "source": "types_index",
       "target": "types_index_exercisedetailstate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/index.ts",
+      "source_location": "L155",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "types_index",
+      "target": "types_index_expandmuscle"
     },
     {
       "relation": "contains",
@@ -30839,6 +30920,16 @@
       "confidence_score": 1.0,
       "source": "types_index",
       "target": "types_index_mediaitem"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/index.ts",
+      "source_location": "L161",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "types_index",
+      "target": "types_index_migrateexercise"
     },
     {
       "relation": "contains",
@@ -30956,9 +31047,9 @@
       "source_file": "src/types/index.ts",
       "source_location": "L187",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "types_index",
-      "target": "types_index_setside",
-      "confidence_score": 1.0
+      "target": "types_index_setside"
     },
     {
       "relation": "contains",
@@ -31156,9 +31247,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports_from",
@@ -31167,9 +31258,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports_from",
@@ -31178,9 +31269,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports_from",
@@ -31189,9 +31280,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports",
@@ -31266,9 +31357,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "types_index_exercise",
-      "confidence_score": 1.0
+      "target": "types_index_exercise"
     },
     {
       "relation": "imports",
@@ -31277,9 +31368,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "types_index_exercise",
-      "confidence_score": 1.0
+      "target": "types_index_exercise"
     },
     {
       "relation": "imports",
@@ -31288,9 +31379,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "types_index_exercise",
-      "confidence_score": 1.0
+      "target": "types_index_exercise"
     },
     {
       "relation": "imports",
@@ -31321,9 +31412,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "types_index_setside",
-      "confidence_score": 1.0
+      "target": "types_index_setside"
     },
     {
       "relation": "imports",
@@ -31354,9 +31445,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "types_index_setentry",
-      "confidence_score": 1.0
+      "target": "types_index_setentry"
     },
     {
       "relation": "imports",
@@ -31365,9 +31456,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "types_index_setentry",
-      "confidence_score": 1.0
+      "target": "types_index_setentry"
     },
     {
       "relation": "imports",
@@ -31376,9 +31467,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "types_index_setentry",
-      "confidence_score": 1.0
+      "target": "types_index_setentry"
     },
     {
       "relation": "imports",
@@ -31387,9 +31478,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "types_index_sessionexerciseentry",
-      "confidence_score": 1.0
+      "target": "types_index_sessionexerciseentry"
     },
     {
       "relation": "imports",
@@ -31398,9 +31489,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "types_index_sessionexerciseentry",
-      "confidence_score": 1.0
+      "target": "types_index_sessionexerciseentry"
     },
     {
       "relation": "imports",
@@ -31453,9 +31544,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "types_index_session",
-      "confidence_score": 1.0
+      "target": "types_index_session"
     },
     {
       "relation": "imports",
@@ -31464,9 +31555,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "types_index_session",
-      "confidence_score": 1.0
+      "target": "types_index_session"
     },
     {
       "relation": "imports",
@@ -31645,9 +31736,9 @@
       "source_file": "src/utils/backup.ts",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_backup_mergebackup",
-      "target": "utils_backup_readarray",
-      "confidence_score": 1.0
+      "target": "utils_backup_readarray"
     },
     {
       "relation": "contains",
@@ -32000,9 +32091,9 @@
       "source_file": "src/utils/format.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_format_test",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "imports",
@@ -32073,9 +32164,9 @@
       "source_file": "src/utils/format.ts",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_format",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "contains",
@@ -32103,9 +32194,9 @@
       "source_file": "src/utils/format.ts",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_format",
-      "target": "utils_format_side_prefix",
-      "confidence_score": 1.0
+      "target": "utils_format_side_prefix"
     },
     {
       "relation": "contains",
@@ -32124,9 +32215,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_format",
-      "confidence_score": 1.0
+      "target": "utils_format"
     },
     {
       "relation": "imports",
@@ -32135,9 +32226,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "calls",
@@ -32146,9 +32237,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_withoutside",
-      "target": "utils_format_formatset",
-      "confidence_score": 1.0
+      "target": "utils_format_formatset"
     },
     {
       "relation": "contains",
@@ -32446,9 +32537,9 @@
       "source_file": "src/utils/nutrition.ts",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_nutrition_getaveragedailyintake",
-      "target": "utils_nutrition_getdaysago",
-      "confidence_score": 1.0
+      "target": "utils_nutrition_getdaysago"
     },
     {
       "relation": "calls",
@@ -32467,9 +32558,9 @@
       "source_file": "src/utils/nutrition.ts",
       "source_location": "L137",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_nutrition_estimatetdee",
-      "target": "utils_nutrition_normalizeweighttokg",
-      "confidence_score": 1.0
+      "target": "utils_nutrition_normalizeweighttokg"
     },
     {
       "relation": "calls",
@@ -32478,9 +32569,9 @@
       "source_file": "src/utils/nutrition.ts",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_nutrition_getweighttrend",
-      "target": "utils_nutrition_normalizeweighttokg",
-      "confidence_score": 1.0
+      "target": "utils_nutrition_normalizeweighttokg"
     },
     {
       "relation": "contains",
@@ -32673,9 +32764,9 @@
       "source_file": "src/utils/patternDetection.ts",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_patterndetection_detectpattern",
-      "target": "utils_patterndetection_getdismissed",
-      "confidence_score": 1.0
+      "target": "utils_patterndetection_getdismissed"
     },
     {
       "relation": "calls",
@@ -32684,9 +32775,9 @@
       "source_file": "src/utils/patternDetection.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_patterndetection_dismisspattern",
-      "target": "utils_patterndetection_getdismissed",
-      "confidence_score": 1.0
+      "target": "utils_patterndetection_getdismissed"
     },
     {
       "relation": "imports_from",
@@ -32851,9 +32942,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_pr",
-      "confidence_score": 1.0
+      "target": "utils_pr"
     },
     {
       "relation": "imports",
@@ -32862,9 +32953,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_pr_calculatepr",
-      "confidence_score": 1.0
+      "target": "utils_pr_calculatepr"
     },
     {
       "relation": "calls",
@@ -32873,9 +32964,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_pr_calculatepr",
-      "confidence_score": 1.0
+      "target": "utils_pr_calculatepr"
     },
     {
       "relation": "imports",
@@ -32884,9 +32975,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_pr_getlastsession",
-      "confidence_score": 1.0
+      "target": "utils_pr_getlastsession"
     },
     {
       "relation": "calls",
@@ -32895,9 +32986,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_pr_getlastsession",
-      "confidence_score": 1.0
+      "target": "utils_pr_getlastsession"
     },
     {
       "relation": "calls",
@@ -33072,9 +33163,9 @@
       "source_file": "src/utils/progression.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_progression_getreprange",
-      "target": "utils_progression_loadrepranges",
-      "confidence_score": 1.0
+      "target": "utils_progression_loadrepranges"
     },
     {
       "relation": "calls",
@@ -33175,9 +33266,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "utils_sets",
-      "confidence_score": 1.0
+      "target": "utils_sets"
     },
     {
       "relation": "imports",
@@ -33186,9 +33277,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "utils_sets_addset",
-      "confidence_score": 1.0
+      "target": "utils_sets_addset"
     },
     {
       "relation": "imports",
@@ -33197,9 +33288,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "utils_sets_expandforsides",
-      "confidence_score": 1.0
+      "target": "utils_sets_expandforsides"
     },
     {
       "relation": "imports",
@@ -33208,9 +33299,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "utils_sets_matchsides",
-      "confidence_score": 1.0
+      "target": "utils_sets_matchsides"
     },
     {
       "relation": "imports",
@@ -33219,9 +33310,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "contains",
@@ -33229,9 +33320,9 @@
       "source_file": "src/utils/sets.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets_test",
-      "target": "utils_sets_test_blank",
-      "confidence_score": 1.0
+      "target": "utils_sets_test_blank"
     },
     {
       "relation": "contains",
@@ -33239,9 +33330,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "utils_sets_addset",
-      "confidence_score": 1.0
+      "target": "utils_sets_addset"
     },
     {
       "relation": "contains",
@@ -33249,9 +33340,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "utils_sets_expandforsides",
-      "confidence_score": 1.0
+      "target": "utils_sets_expandforsides"
     },
     {
       "relation": "contains",
@@ -33259,9 +33350,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "utils_sets_matchsides",
-      "confidence_score": 1.0
+      "target": "utils_sets_matchsides"
     },
     {
       "relation": "contains",
@@ -33269,9 +33360,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "contains",
@@ -33279,9 +33370,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "utils_sets_sidedness",
-      "confidence_score": 1.0
+      "target": "utils_sets_sidedness"
     },
     {
       "relation": "contains",
@@ -33289,9 +33380,9 @@
       "source_file": "src/utils/sets.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_sets",
-      "target": "utils_sets_sides",
-      "confidence_score": 1.0
+      "target": "utils_sets_sides"
     },
     {
       "relation": "imports_from",
@@ -33300,9 +33391,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_sets",
-      "confidence_score": 1.0
+      "target": "utils_sets"
     },
     {
       "relation": "imports",
@@ -33311,9 +33402,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "calls",
@@ -33322,9 +33413,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_sets_setnumbers",
-      "confidence_score": 1.0
+      "target": "utils_sets_setnumbers"
     },
     {
       "relation": "imports_from",
@@ -33478,9 +33569,9 @@
       "source_file": "src/utils/supporter.ts",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_supporter_activatecode",
-      "target": "utils_supporter_sha256",
-      "confidence_score": 1.0
+      "target": "utils_supporter_sha256"
     },
     {
       "relation": "calls",
@@ -33519,9 +33610,9 @@
       "source_file": "src/utils/supporter.ts",
       "source_location": "L57",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_supporter_activatecode",
-      "target": "utils_supporter_verifycode",
-      "confidence_score": 1.0
+      "target": "utils_supporter_verifycode"
     },
     {
       "relation": "imports_from",
@@ -33562,9 +33653,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification"
     },
     {
       "relation": "imports",
@@ -33573,9 +33664,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_buildworkoutnotification",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_buildworkoutnotification"
     },
     {
       "relation": "contains",
@@ -33583,9 +33674,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_test_bench",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_test_bench"
     },
     {
       "relation": "contains",
@@ -33593,9 +33684,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_test_exercise",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_test_exercise"
     },
     {
       "relation": "contains",
@@ -33603,9 +33694,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_test_history",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_test_history"
     },
     {
       "relation": "contains",
@@ -33613,9 +33704,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_test_past",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_test_past"
     },
     {
       "relation": "contains",
@@ -33623,9 +33714,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_test_row",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_test_row"
     },
     {
       "relation": "contains",
@@ -33633,9 +33724,9 @@
       "source_file": "src/utils/workoutNotification.test.ts",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_test",
-      "target": "utils_workoutnotification_test_squat",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_test_squat"
     },
     {
       "relation": "contains",
@@ -33643,9 +33734,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_buildworkoutnotification",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_buildworkoutnotification"
     },
     {
       "relation": "contains",
@@ -33653,9 +33744,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_chipfor",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_chipfor"
     },
     {
       "relation": "contains",
@@ -33663,9 +33754,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_describeset",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_describeset"
     },
     {
       "relation": "contains",
@@ -33673,9 +33764,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_iswarmup",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_iswarmup"
     },
     {
       "relation": "contains",
@@ -33683,9 +33774,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_lasttimefor",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_lasttimefor"
     },
     {
       "relation": "contains",
@@ -33693,9 +33784,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_samekind",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_samekind"
     },
     {
       "relation": "contains",
@@ -33703,9 +33794,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_side_suffix",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_side_suffix"
     },
     {
       "relation": "contains",
@@ -33713,9 +33804,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_withoutside",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_withoutside"
     },
     {
       "relation": "contains",
@@ -33723,9 +33814,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification",
-      "target": "utils_workoutnotification_workoutnotificationcontent",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_workoutnotificationcontent"
     },
     {
       "relation": "calls",
@@ -33734,9 +33825,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_workoutnotification_iswarmup",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_iswarmup"
     },
     {
       "relation": "calls",
@@ -33745,9 +33836,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_samekind",
-      "target": "utils_workoutnotification_iswarmup",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_iswarmup"
     },
     {
       "relation": "calls",
@@ -33756,9 +33847,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_workoutnotification_lasttimefor",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_lasttimefor"
     },
     {
       "relation": "calls",
@@ -33767,9 +33858,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_workoutnotification_withoutside",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_withoutside"
     },
     {
       "relation": "calls",
@@ -33778,9 +33869,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_describeset",
-      "target": "utils_workoutnotification_chipfor",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_chipfor"
     },
     {
       "relation": "calls",
@@ -33789,9 +33880,9 @@
       "source_file": "src/utils/workoutNotification.ts",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "utils_workoutnotification_buildworkoutnotification",
-      "target": "utils_workoutnotification_describeset",
-      "confidence_score": 1.0
+      "target": "utils_workoutnotification_describeset"
     },
     {
       "relation": "contains",
@@ -34685,5 +34776,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c4221b26303e33c092dc0740e334d89cf6b6248e"
+  "built_at_commit": "28b0322e3908fb1765c89534fc3886c578bc52a2"
 }

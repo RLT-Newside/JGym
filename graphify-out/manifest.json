@@ -5,7 +5,7 @@
     "semantic_hash": ""
   },
   "android/app/build.gradle": {
-    "mtime": 1795703959.3782837,
+    "mtime": 1795803572.301268,
     "ast_hash": "df79a54fb483932fd1e00a10a593777b",
     "semantic_hash": ""
   },
@@ -30,7 +30,7 @@
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/rltnewside/jgym/MainActivity.java": {
-    "mtime": 1795703959.3782837,
+    "mtime": 1795803572.303268,
     "ast_hash": "79a3154a4fd9ee08ab30cb4eefd8b99b",
     "semantic_hash": ""
   },
@@ -90,7 +90,7 @@
     "semantic_hash": ""
   },
   "design/icon/build.mjs": {
-    "mtime": 1795703968.8819556,
+    "mtime": 1795803572.305268,
     "ast_hash": "e04be47c97d1927369b1e6d552f4f1b4",
     "semantic_hash": ""
   },
@@ -640,8 +640,8 @@
     "semantic_hash": ""
   },
   "src/pages/train/components/exercise-entry/exercise-entry.test.tsx": {
-    "mtime": 1795702644.6885657,
-    "ast_hash": "f6c73b69e53485a875c491cfd6b5f77d",
+    "mtime": 1795853563.091408,
+    "ast_hash": "37999ad9976ac366c59dcd6bf75691b9",
     "semantic_hash": ""
   },
   "src/pages/train/components/exercise-entry/exercise-entry.tsx": {
@@ -680,13 +680,13 @@
     "semantic_hash": ""
   },
   "src/pages/train/components/set-row/set-row.test.tsx": {
-    "mtime": 1795702575.643969,
-    "ast_hash": "75cff157d1d959ab4411c5258f7a6463",
+    "mtime": 1795853507.5780125,
+    "ast_hash": "cfe727de4b9c88dd65ee9320680b5b63",
     "semantic_hash": ""
   },
   "src/pages/train/components/set-row/set-row.tsx": {
-    "mtime": 1795702575.6429622,
-    "ast_hash": "af2f9b64b1d5e9e7368a0231f5e30ffe",
+    "mtime": 1795853601.3014185,
+    "ast_hash": "a4737fc71f716c18bf8fdd7517cbe03f",
     "semantic_hash": ""
   },
   "src/pages/train/components/workout-summary-modal/workout-summary-modal.tsx": {
@@ -695,13 +695,13 @@
     "semantic_hash": ""
   },
   "src/pages/train/train.container.test.tsx": {
-    "mtime": 1795703847.839275,
-    "ast_hash": "0ef94711a32b8944c90edd3d48f001b0",
+    "mtime": 1795803572.3072677,
+    "ast_hash": "3a2219f11f3b036898001b5c4c5fe188",
     "semantic_hash": ""
   },
   "src/pages/train/train.container.tsx": {
-    "mtime": 1795703840.9395776,
-    "ast_hash": "7a437f6091f3e6be6797fe1a2987a655",
+    "mtime": 1795803572.308268,
+    "ast_hash": "bc2ebcb8028f8d69f5650a42148d0a69",
     "semantic_hash": ""
   },
   "src/pages/train/train.view.tsx": {
@@ -1635,13 +1635,13 @@
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationDismissReceiver.java": {
-    "mtime": 1795703946.0662043,
-    "ast_hash": "913b0f54028e8988e05ccb632cc48ddd",
+    "mtime": 1795803572.3042681,
+    "ast_hash": "1e2db59db6f14e3d374518eabd15ffdf",
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/rltnewside/jgym/WorkoutNotificationPlugin.java": {
-    "mtime": 1795703945.5030396,
-    "ast_hash": "a374b305e0db137b8a090a05d6b8b3c7",
+    "mtime": 1795803572.3042681,
+    "ast_hash": "0acdbeb50204055c28615347ecab6bc4",
     "semantic_hash": ""
   },
   "src/components/unilateral-toggle/unilateral-toggle.tsx": {
@@ -1650,13 +1650,13 @@
     "semantic_hash": ""
   },
   "src/hooks/useWorkoutNotification.test.ts": {
-    "mtime": 1795703847.8362732,
-    "ast_hash": "f596c3fdea54a1168413ae1163eb4e1d",
+    "mtime": 1795803572.3062677,
+    "ast_hash": "02ea1ca2a652ba350f6f6483e9f087da",
     "semantic_hash": ""
   },
   "src/hooks/useWorkoutNotification.ts": {
-    "mtime": 1795703847.8352728,
-    "ast_hash": "23e3efb4f799c05b71db7b1353d6ae81",
+    "mtime": 1795803572.3072677,
+    "ast_hash": "4596fc36c75a2d73d11d0f638cf26a1d",
     "semantic_hash": ""
   },
   "src/pages/train/components/workout-summary-modal/workout-summary-modal.test.tsx": {
@@ -1675,13 +1675,13 @@
     "semantic_hash": ""
   },
   "src/utils/workoutNotification.test.ts": {
-    "mtime": 1795703847.8352728,
-    "ast_hash": "0e1c424b4aeb0f4a1d2feb68d41792e9",
+    "mtime": 1795803572.308268,
+    "ast_hash": "29011a7401b3c27790bbfe072a5a2c88",
     "semantic_hash": ""
   },
   "src/utils/workoutNotification.ts": {
-    "mtime": 1795703742.924115,
-    "ast_hash": "33c93e5a80ca8fb15376c834f7759caa",
+    "mtime": 1795803572.309268,
+    "ast_hash": "80419ea4bbf14961c94626f28634a0cd",
     "semantic_hash": ""
   }
 }
