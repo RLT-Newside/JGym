@@ -52,8 +52,8 @@ jobs:
         env:
           TOKEN: ci-token-0123456789abcdef
         run: |
-          docker run -d --name jgym-sync -p 8080:8080 -e JGYM_TOKEN=$TOKEN jgym-sync:ci
-          for i in $(seq 1 20); do curl -sf http://127.0.0.1:8080/health && break; sleep 1; done
+          docker run -d --name jgym-sync -p 8080:8080 -e "JGYM_TOKEN=$TOKEN" jgym-sync:ci
+          for _ in $(seq 1 20); do curl -sf http://127.0.0.1:8080/health && break; sleep 1; done
           curl -sf -o /dev/null -X PUT -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
             --data '{"gym_sessions":[]}' http://127.0.0.1:8080/api/snapshot
           curl -sf -H "Authorization: Bearer $TOKEN" http://127.0.0.1:8080/metrics | grep -q '^jgym_sessions 0$'

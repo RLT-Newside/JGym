@@ -11,6 +11,25 @@ It has no dependencies: Node 22.18 or newer runs the TypeScript sources directly
 
 ## Quick start (Docker)
 
+A ready image for amd64 and arm64 (e.g. a Raspberry Pi) is published from `main`: `ghcr.io/rlt-newside/jgym-sync:latest`. Put the settings from [`.env.example`](.env.example) into a `.env` next to this `docker-compose.yml`:
+
+```yaml
+services:
+  jgym-sync:
+    image: ghcr.io/rlt-newside/jgym-sync:latest
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file: .env
+    volumes:
+      - jgym-data:/data
+
+volumes:
+  jgym-data:
+```
+
+Or build it from this repository:
+
 ```bash
 cp server/.env.example server/.env      # set JGYM_TOKEN and JGYM_READ_TOKEN (openssl rand -hex 32)
 docker compose -f server/docker-compose.yml up -d --build
