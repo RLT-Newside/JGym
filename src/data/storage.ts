@@ -29,6 +29,10 @@ export const STORAGE_KEYS = {
   barcodeConsent: 'gym_barcode_consent',
   // AI food scan endpoint; saving it is the user's consent. Holds an API key, so never exported.
   aiFoodConfig: 'gym_ai_food_config',
+  // Homelab sync server address and token. Holds a token, so never exported.
+  syncConfig: 'gym_sync_config',
+  // Outcome of the last homelab sync on this device.
+  syncState: 'gym_sync_state',
   // One-time migrations.
   relinkImagesV1: 'gym_relink_images_v1',
   // Supporter activation.
@@ -41,3 +45,14 @@ export const STORAGE_KEYS = {
 } as const
 
 export type StorageKey = (typeof STORAGE_KEYS)[keyof typeof STORAGE_KEYS]
+
+/**
+ * Keys that stay on this device: never exported, never imported, kept when a backup replaces
+ * everything. They hold secrets or point the app at a server, and a backup file from elsewhere
+ * must not be able to send the user's data somewhere else.
+ */
+export const DEVICE_ONLY_KEYS: readonly string[] = [
+  STORAGE_KEYS.aiFoodConfig,
+  STORAGE_KEYS.syncConfig,
+  STORAGE_KEYS.syncState,
+]

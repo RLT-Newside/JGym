@@ -1,8 +1,55 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { mergeBackup } from './backup'
+import { collectBackup, mergeBackup } from './backup'
 
 beforeEach(() => {
   localStorage.clear()
+})
+
+describe('collectBackup', () => {
+  it('collects every gym_ key with its parsed value', () => {
+    localStorage.setItem('gym_sessions', JSON.stringify([{ id: 's1' }]))
+    localStorage.setItem('gym_theme', 'coral')
+    localStorage.setItem('other_app', 'x')
+
+    expect(collectBackup()).toEqual({ gym_sessions: [{ id: 's1' }], gym_theme: 'coral' })
+  })
+
+  it('leaves out what belongs to this device only: the sync server and the AI food scan endpoint', () => {
+    localStorage.setItem('gym_sessions', '[]')
+    localStorage.setItem('gym_sync_config', JSON.stringify({ url: 'http://nas:8080', token: 'secret' }))
+    localStorage.setItem('gym_sync_state', JSON.stringify({ lastSyncAt: '2026-11-28T10:00:00.000Z' }))
+    localStorage.setItem('gym_ai_food_config', JSON.stringify({ apiKey: 'secret' }))
+
+    expect(collectBackup()).toEqual({ gym_sessions: [] })
+  })
+})
+
+describe('mergeBackup and device-only settings', () => {
+  it('keeps the sync server and AI endpoint of this device when replacing everything', () => {
+    localStorage.setItem('gym_sync_config', JSON.stringify({ url: 'http://nas:8080', token: 'secret' }))
+    localStorage.setItem('gym_ai_food_config', JSON.stringify({ apiKey: 'secret' }))
+
+    mergeBackup({ gym_sessions: [] }, 'replace')
+
+    expect(JSON.parse(localStorage.getItem('gym_sync_config') ?? 'null')).toEqual({
+      url: 'http://nas:8080',
+      token: 'secret',
+    })
+    expect(localStorage.getItem('gym_ai_food_config')).not.toBeNull()
+  })
+
+  it('never takes a sync server or AI endpoint from a backup file', () => {
+    mergeBackup(
+      {
+        gym_sync_config: { url: 'https://attacker.example', token: 't' },
+        gym_ai_food_config: { endpoint: 'https://attacker.example' },
+      },
+      'merge',
+    )
+
+    expect(localStorage.getItem('gym_sync_config')).toBeNull()
+    expect(localStorage.getItem('gym_ai_food_config')).toBeNull()
+  })
 })
 
 describe('mergeBackup', () => {
