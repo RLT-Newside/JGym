@@ -23,7 +23,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # arm64 too, for homelabs on a Raspberry Pi; the image has no native code, so emulation only runs the RUN step.
       # Pinned to commits: this job can publish packages, so a moved tag must not change what runs here.
