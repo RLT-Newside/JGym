@@ -18,6 +18,7 @@ A mobile workout tracker and music controller for Android, built with React + Ca
 - **Nutrition** — calorie, protein, water, and weight logging
 - **Music** — browse and control SimpMusic playback with shuffle/repeat/queue editing
 - **Wiki** — exercise reference library and plan builder
+- **Homelab sync** — optional backups to your own server, with Prometheus metrics and a Grafana dashboard ([setup](server/README.md))
 
 ## Requirements
 
@@ -45,7 +46,7 @@ Releases are built and signed automatically on every push to `main` via GitHub A
 
 ## Privacy
 
-JGym stores all data locally on your device. No accounts, no tracking, no ads. [Full Privacy Policy](PRIVACY_POLICY.md).
+JGym stores all data locally on your device. No accounts, no tracking, no ads. If you set up the optional homelab sync, a copy goes to the server you run yourself. [Full Privacy Policy](PRIVACY_POLICY.md).
 
 **Age requirement:** 13+
 

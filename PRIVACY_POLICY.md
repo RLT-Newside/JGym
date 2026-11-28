@@ -1,6 +1,6 @@
 # Privacy Policy — JGym
 
-**Last Updated:** 2026-09-30
+**Last Updated:** 2026-11-28
 
 ## 1. Who We Are
 
@@ -19,7 +19,7 @@ JGym stores the following data **locally on your device only**:
 - Training plans and preferences
 - App settings (theme, supporter status)
 
-**All data remains on your device.** We do not operate servers that receive or store your data.
+**All data remains on your device.** We do not operate servers that receive or store your data. If you set up the optional homelab sync (section 3), a copy goes to a server you run yourself.
 
 ## 3. Third-Party Services
 
@@ -38,6 +38,13 @@ JGym makes the following optional network requests:
 - **Recipient:** The server you configure — a model you host yourself (e.g. Ollama) or a third party such as Anthropic. JGym cannot verify who operates that server and has no control over how it handles your photos
 - **Purpose:** Estimate calories and macros for the photographed food
 - **You can opt out:** Don't use "Scan Photo", or revoke consent via "Change AI server / revoke consent" in the scanner. The API key is stored on your device only and is excluded from "Export All" backups
+
+### Homelab sync server (opt-in)
+- **When:** Only after you enter a server address and token under Settings → Homelab Sync; then when the app starts or returns to the foreground and shortly after a workout is saved, if the server is reachable
+- **What is sent:** A full backup of your JGym data (the same content as "Export All") and the token you entered
+- **Recipient:** The server at the address you enter — normally the JGym sync server you run yourself, e.g. in your homelab. We never receive this data
+- **Purpose:** Keep a backup you can restore, and provide statistics for your own Prometheus and Grafana
+- **You can opt out:** Don't set up the sync, or tap "Disconnect" in Settings → Homelab Sync. The address and token are stored on your device only and are excluded from backups. Backups already stored on your server stay there until you delete them
 
 ### GitHub API (update check & supporter verification)
 - **When:** On app startup
