@@ -1,0 +1,13 @@
+# Scrape job for the JGym sync server. In your own Prometheus, copy the `jgym` job and replace
+# `credentials_file` with `credentials: <JGYM_READ_TOKEN>` or a file that holds the token.
+global:
+  scrape_interval: 1m
+
+scrape_configs:
+  - job_name: jgym
+    metrics_path: /metrics
+    authorization:
+      type: Bearer
+      credentials_file: /run/secrets/jgym_read_token
+    static_configs:
+      - targets: ["jgym-sync:8080"]
