@@ -1,4 +1,5 @@
 // Copyright (C) 2024-2026 Justin Marty (RLT-Newside). Licensed under GPL-3.0.
+import { Capacitor } from '@capacitor/core'
 import { useCallback, useEffect, useState } from 'react'
 import { STORAGE_KEYS } from '../data/storage'
 import { parseSha256Digest } from '../utils/app-update'
@@ -50,9 +51,11 @@ export function useUpdateCheck() {
 
   // Automatic check on mount, throttled to one API call per 24h to stay under
   // the unauthenticated rate limit. Serves the cached result inside the window.
+  // Updates ship as APKs for the Android app. The web build is redeployed in place,
+  // so it never offers one.
   useEffect(() => {
     const current = currentVersion()
-    if (current === '0.0.0') return
+    if (current === '0.0.0' || !Capacitor.isNativePlatform()) return
 
     const last = Number(localStorage.getItem(CHECK_KEY) ?? 0)
     if (Date.now() - last < DAY_MS) {
@@ -94,6 +97,7 @@ export function useUpdateCheck() {
 
   // Manual check that bypasses the 24h throttle (for a "Check for updates" button).
   const checkNow = useCallback(async (): Promise<CheckResult> => {
+    if (!Capacitor.isNativePlatform()) return 'latest'
     const current = currentVersion()
     if (current === '0.0.0') return 'error'
     setChecking(true)
