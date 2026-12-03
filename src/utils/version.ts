@@ -13,3 +13,21 @@ export function isNewer(a: string, b: string): boolean {
   }
   return false
 }
+
+const RELEASE_TAG = /^refs\/tags\/v?(\d+\.\d+\.\d+)(\^\{\})?$/
+
+// Picks the version for `commit` from `git ls-remote --tags` output: the release tag
+// on that commit if it has one, else the newest release. Annotated tags are matched
+// through their peeled `^{}` line, which carries the tagged commit.
+export function versionFromRemoteTags(lsRemote: string, commit: string): string | null {
+  let onCommit: string | null = null
+  let newest: string | null = null
+  for (const line of lsRemote.split('\n')) {
+    const [sha, ref] = line.trim().split('\t')
+    const version = ref?.match(RELEASE_TAG)?.[1]
+    if (!sha || !version) continue
+    if (sha === commit && (!onCommit || isNewer(version, onCommit))) onCommit = version
+    if (!newest || isNewer(version, newest)) newest = version
+  }
+  return onCommit ?? newest
+}

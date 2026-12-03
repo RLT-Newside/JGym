@@ -410,13 +410,13 @@
     "semantic_hash": ""
   },
   "src/hooks/useUpdateCheck.test.ts": {
-    "mtime": 1795862493.2288413,
-    "ast_hash": "d949bf62aa0e9ff694f6584efe230a07",
+    "mtime": 1796238251.4566464,
+    "ast_hash": "e07e482115a541765b2266640dc56a60",
     "semantic_hash": ""
   },
   "src/hooks/useUpdateCheck.ts": {
-    "mtime": 1795862493.2298403,
-    "ast_hash": "fad8d1846e366fd3ce3d483c79c79ddc",
+    "mtime": 1796238251.4556441,
+    "ast_hash": "d9864447adc6431b3b72d70a4e47f461",
     "semantic_hash": ""
   },
   "src/hooks/useUpdateInstall.test.ts": {
@@ -865,13 +865,13 @@
     "semantic_hash": ""
   },
   "src/utils/version.test.ts": {
-    "mtime": 1795862493.2936697,
-    "ast_hash": "22b60dcb2b949dd9fbcfd278d5d9f15d",
+    "mtime": 1796238262.4124298,
+    "ast_hash": "10b890bf111926ef2accbf26c785510b",
     "semantic_hash": ""
   },
   "src/utils/version.ts": {
-    "mtime": 1795862493.29467,
-    "ast_hash": "92b2fbdf16d94b4885e8cba6f4731538",
+    "mtime": 1796238251.4556441,
+    "ast_hash": "406e36b5410cf68c6a8505038bec4455",
     "semantic_hash": ""
   },
   "supporter-hashes.json": {
@@ -895,13 +895,13 @@
     "semantic_hash": ""
   },
   "vercel.json": {
-    "mtime": 1794567016.033907,
-    "ast_hash": "3c4fd57049e319b74105b3d3c687c5ad",
+    "mtime": 1796238190.178889,
+    "ast_hash": "5bbb444a8f0f55775e9211f40e671a0c",
     "semantic_hash": ""
   },
   "vite.config.ts": {
-    "mtime": 1794567016.033907,
-    "ast_hash": "2c9770984c81e90c2bb790b43db76725",
+    "mtime": 1796238189.6980608,
+    "ast_hash": "c4a05c781913e346a8e62a96697300a4",
     "semantic_hash": ""
   },
   "vitest.config.ts": {
@@ -910,18 +910,18 @@
     "semantic_hash": ""
   },
   ".github/workflows/beta.yml": {
-    "mtime": 1794567015.8176997,
-    "ast_hash": "8add9604dd30c817a77b7deb2f24d4ea",
+    "mtime": 1796238000.137859,
+    "ast_hash": "704f2130c0b36ad405b53033f4ed7e94",
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
-    "mtime": 1795863312.3833745,
-    "ast_hash": "9705a56a4b5f78b943a572bca1e0f293",
+    "mtime": 1796238000.137859,
+    "ast_hash": "59b35480d7dcfe9bb65f46d47b4c62f1",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1794567015.8192058,
-    "ast_hash": "aa2ca55be1ef0e490ed73d7a0903e460",
+    "mtime": 1795866460.9112089,
+    "ast_hash": "eaafeb02f7d7982e4efe0c119af795e6",
     "semantic_hash": ""
   },
   "PLUGINS.md": {
@@ -1800,8 +1800,8 @@
     "semantic_hash": ""
   },
   "server/README.md": {
-    "mtime": 1795863293.9651382,
-    "ast_hash": "751883283099285b552f21dc0bf24948",
+    "mtime": 1795866460.249717,
+    "ast_hash": "fc2f57adfa84c317a2113ab5c70066b0",
     "semantic_hash": ""
   },
   "server/docker-compose.yml": {
@@ -1827,6 +1827,16 @@
   "server/monitoring/prometheus.yml": {
     "mtime": 1795862642.3516898,
     "ast_hash": "fba1a5604e1d958774dfb0f01d4f1f60",
+    "semantic_hash": ""
+  },
+  ".github/dependabot.yml": {
+    "mtime": 1795866828.617471,
+    "ast_hash": "52ec6dadfd5329645e4c707c9948c261",
+    "semantic_hash": ""
+  },
+  ".github/workflows/server-image.yml": {
+    "mtime": 1796238000.138863,
+    "ast_hash": "e4fb2885b5d9c4d253f8b63da038f462",
     "semantic_hash": ""
   }
 }

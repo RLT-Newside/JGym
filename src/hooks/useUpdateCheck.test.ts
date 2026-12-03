@@ -1,4 +1,5 @@
-import { renderHook, waitFor } from '@testing-library/react'
+import { Capacitor } from '@capacitor/core'
+import { act, renderHook, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { useUpdateCheck } from './useUpdateCheck'
 
@@ -7,9 +8,21 @@ vi.stubGlobal('__APP_VERSION__', '1.2.9')
 const CHECK_KEY = 'gym_update_last_check'
 const CACHE_KEY = 'gym_update_cached'
 
+function newerReleaseFetch() {
+  return vi.fn().mockResolvedValue({
+    ok: true,
+    json: () =>
+      Promise.resolve({
+        tag_name: 'v2.0.0',
+        assets: [{ name: 'app.apk', browser_download_url: 'https://example.com/app.apk' }],
+      }),
+  })
+}
+
 beforeEach(() => {
   localStorage.clear()
   vi.restoreAllMocks()
+  vi.spyOn(Capacitor, 'isNativePlatform').mockReturnValue(true)
 })
 
 afterEach(() => {
@@ -104,6 +117,39 @@ describe('useUpdateCheck', () => {
     await waitFor(() => {
       expect(fetch).toHaveBeenCalled()
     })
+    expect(result.current.update).toBeNull()
+  })
+})
+
+// Updates ship as APKs for the Android app; the web build is redeployed in place.
+describe('useUpdateCheck on the web build', () => {
+  beforeEach(() => {
+    vi.mocked(Capacitor.isNativePlatform).mockReturnValue(false)
+  })
+
+  it('skips the automatic check, so a newer APK is never offered', () => {
+    localStorage.setItem(CHECK_KEY, String(Date.now() - 25 * 60 * 60 * 1000))
+    const fetchMock = newerReleaseFetch()
+    vi.stubGlobal('fetch', fetchMock)
+
+    const { result } = renderHook(() => useUpdateCheck())
+
+    expect(fetchMock).not.toHaveBeenCalled()
+    expect(result.current.update).toBeNull()
+  })
+
+  it('reports the manual check as up to date without asking GitHub', async () => {
+    const fetchMock = newerReleaseFetch()
+    vi.stubGlobal('fetch', fetchMock)
+    const { result } = renderHook(() => useUpdateCheck())
+
+    let outcome: string | undefined
+    await act(async () => {
+      outcome = await result.current.checkNow()
+    })
+
+    expect(outcome).toBe('latest')
+    expect(fetchMock).not.toHaveBeenCalled()
     expect(result.current.update).toBeNull()
   })
 })

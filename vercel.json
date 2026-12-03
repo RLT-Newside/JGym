@@ -1,5 +1,5 @@
 {
-  "buildCommand": "git fetch --tags --depth=1 || true && npm run build",
+  "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "headers": [
     {
